@@ -32,7 +32,7 @@
 
 * 进度(Progress)
  + [[20160830前的进展列表|oto-monthly-plan-201608]]
- + [[每周列表|oto-monthly-weely-progress]]
+ + [[每周进展列表|oto-monthly-weely-progress]]
 
 * 修复缺陷(bugfix)
  + [最新bug列表](https://dev.openthos.org/zentao/zentao/bug-browse-1.html)
