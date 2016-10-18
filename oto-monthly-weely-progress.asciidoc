@@ -1,0 +1,19 @@
+Weekly Report 2016-10-8~2016-10-14
+
+Multiwindow/Settings组：
+https://github.com/openthos/multiwin-analysis/issues/588
+
+Multiwindow/Analysis组：
+https://github.com/openthos/multiwin-analysis/issues/590
+
+Multiwindow/Systemui组：
+https://github.com/openthos/multiwin-analysis/issues/587
+
+Launcher组：
+https://github.com/openthos/desktop-analysis/issues/51
+
+System-analysis组：
+https://github.com/openthos/system-analysis/blob/master/display/weeklyreport-2016-10-14.md
+
+Test组：
+https://github.com/openthos/app-testing-results/issues/236
