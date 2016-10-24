@@ -69,3 +69,4 @@
  * [[Android 系统稳定性 - OOM（二）|http://rayleeya.iteye.com/blog/1956638]]
  * [[Android 性能优化（一）|http://rayleeya.iteye.com/blog/1961005]]
  * [[Android最佳实践之响应灵敏性|http://rayleeya.iteye.com/blog/940086]]
+ * [[Android 性能优化典范系列文章|http://mp.weixin.qq.com/s?__biz=MzA4MzEwOTkyMQ==&mid=2667376274&idx=1&sn=b35396dc9e2749da076b94979c9c5424&chksm=84f33fdcb384b6cac52b98a29cf379178afe69d6761e92b4b7ad35627c722ac3dbf6887a28c7&mpshare=1&scene=1&srcid=1011ObiSQI9cClmRpq89H8XD#rd]]
