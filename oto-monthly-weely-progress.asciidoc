@@ -17,3 +17,23 @@ https://github.com/openthos/system-analysis/blob/master/display/weeklyreport-201
 
 ### Test组：
 https://github.com/openthos/app-testing-results/issues/236
+
+## Weekly Report 2016-10-17~2016-10-21
+
+### Multiwindow/Settings组：
+
+
+### Multiwindow/Analysis组：
+https://github.com/openthos/multiwin-analysis/issues/634
+
+### Multiwindow/Systemui组：
+https://github.com/openthos/multiwin-analysis/issues/626
+
+### Launcher组：
+
+
+### System-analysis组：
+https://github.com/openthos/system-analysis/blob/master/weekreport/weeklyreport-2016-10-21.md
+
+### Test组：
+https://github.com/openthos/app-testing-results/issues/251
