@@ -21,7 +21,7 @@ https://github.com/openthos/app-testing-results/issues/236
 ## Weekly Report 2016-10-17~2016-10-21
 
 ### Multiwindow/Settings组：
-
+https://github.com/openthos/multiwin-analysis/issues/625
 
 ### Multiwindow/Analysis组：
 https://github.com/openthos/multiwin-analysis/issues/634
