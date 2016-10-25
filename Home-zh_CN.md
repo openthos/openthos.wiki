@@ -31,7 +31,6 @@
  + [[开发者列表|developer list]]
 
 * 进度(Progress)
- + [[20160830前的进展列表|oto-monthly-plan-201608]]
  + [[每周进展列表|oto-monthly-weely-progress]]
 
 * 修复缺陷(bugfix)
