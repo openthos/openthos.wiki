@@ -24,3 +24,4 @@
 - 实现linux app和android app的数据交换,可以相互拷贝粘贴
 - 安装工具 实现双击即可安装到硬盘或U盘.
 - 任务栏有线及WIFI图标间的切换
+- 让各种你想用的Android开源软件(https://f-droid.org/ 中有各种开源的android app信息)能够在OTO中运行
