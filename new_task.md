@@ -18,14 +18,14 @@
 - 用户可以挑选自己的themes，themes可动态切换（窗口标题、按钮、框，状态栏、开始菜单等的显示特色）
 - 支持一个应用可以打开多个实例（至少是某些应用，例如terminal类）
 - alt+tab当停止到带有多个实例的小窗口时，可以展开，对于正在运行的窗口，可以动态看到运行状态的动画效果（这个有难度）
-- 支持Linux版的android studio，实现本地桌面开发
-- 支持Linux版的WPS
+- 支持Linux版的android studio，实现本地桌面开发 （准备11月初步完成）
+- 支持Linux版的WPS（准备11月初步完成）
 - 支持Linux版的看视频程序
-- 支持Linux版的firefox, chrome browser
+- 支持Linux版的firefox, chrome browser （准备11月初步完成）
 - 对于重要应用支持框选、右键等
 - 支持多显示器的扩展模式
 - 实现linux app和android app的数据交换,可以相互拷贝粘贴
-- 安装工具 实现双击即可安装到硬盘或U盘.
+- 安装工具 实现双击即可安装到硬盘或U盘. （准备11月初步完成）
 - 任务栏有线及WIFI图标间的切换
 
 
