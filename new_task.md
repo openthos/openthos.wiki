@@ -27,3 +27,28 @@
 - 实现linux app和android app的数据交换,可以相互拷贝粘贴
 - 安装工具 实现双击即可安装到硬盘或U盘.
 - 任务栏有线及WIFI图标间的切换
+
+
+## 一些可以作为本科/研究生课题的想法
+- android/linux交互/IO访问性能动态分析
+- android/linux不同版本间交互/IO访问性能动态分析
+- android/linux长期运行性能下降原因分析与改进
+- android/linux多窗口支持机制研究
+- android/linux资源泄露异常分析
+- android/linux支持库升级辅助分析与工具实现
+- Linux kernel多核性能优化
+- 基于android/linux系统运行状态的用户行为分析/用户行为识别/
+- android/linux GUI apps协同运行机制研究
+ - 关于课题9的难点/创新点
+   - linux app<-->android app的数据信息共享,进程间调用的机制
+即能否跨系统(linux与app)实现数据共享,能否跨系统实现activity的调用
+没有看到有类似的Project或论文提过. 有难度, 有挑战
+   - linux app == android app 
+即 linux app意识不到它运行在android环境中,需要在android环境中提供一个完整的GUI运行环境
+目前做了一部分工作,但有很大的改进空间
+   -如果做了1, 2, 如何分析和优化其效率? 能否扩展到跨机器
+更偏研究了. 需要了解各种IPC, data share, RPC, distributed data share机制, 足以做博士课题了.
+
+- android/linux多模态交互融合技术研究
+- 基于android/linux系统运行状态的应用程序行为
+- 分析crash和性能下降的自动测试系统
