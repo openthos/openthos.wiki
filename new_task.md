@@ -3,6 +3,7 @@
 
 - 改进[openthos wiki文档](https://github.com/openthos/openthos/wiki/Home-zh_CN),让大家更容易使用和开发openthos
 - 让各种你想用的Android开源软件(https://f-droid.org/ 中有各种开源的android app信息)能够在OTO中运行
+- 发现各种openthos中的bug(不可避免的存在),告知开发人员,甚至自己尝试修复
 - 程序最大化后，标题栏自动隐藏，鼠标到达顶部时自动显示（准备本月底前完成）
 - 状态栏可以自动隐藏（准备本月底前完成）
 - 支持调整分辨率,用户可自行调整（准备本月底前完成）
