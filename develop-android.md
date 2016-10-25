@@ -6,3 +6,5 @@
    * [Android代码结构](android source tree)
    * [Details of android source code](http://elinux.org/Master-android)
    * [Android源代码REPO仓库结构分析](http://blog.csdn.net/luoshengyang/article/details/18195205)
+   * [[android-x86小问题tips]]
+   * [source.android.com](http://source.android.com)
