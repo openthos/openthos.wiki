@@ -8,3 +8,8 @@
    * [Android源代码REPO仓库结构分析](http://blog.csdn.net/luoshengyang/article/details/18195205)
    * [[android-x86小问题tips]]
    * [source.android.com](http://source.android.com)
+   * [Android Systems Programming Tips and Tricks](http://elinux.org/images/c/c9/Android-tips-and-tricks-2010-10.pdf)
+   * [Performance Tuning On Android](http://blog.venmo.com/hf2t3h4x98p5e13z82pl8j66ngcmry/performance-tuning-on-android)
+   * []()
+   * []()
+   * []()
