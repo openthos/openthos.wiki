@@ -56,44 +56,7 @@ PassWord: y48g
  + [[openthos开发指导|develop-openthos]]
  + [[Linux开发指导|develop-Linux]]
  + [[Android开发指导|develop-android]] 
- 
+ + [[文档撰写指导|develop-writing]]
+ + [[github使用指导|using-github]]
+
 **[[Troubleshooting]]**
-
-**学习资料(study materials)**
- + markdown语法相关
-   * [markdown基本语法](https://help.github.com/articles/markdown-basics/)
-   * [GitHub Flavored Markdown语法](https://help.github.com/articles/github-flavored-markdown/)
-   * [mastering markdown](https://guides.github.com/features/mastering-markdown/)
-   * [[Markdown语法 | http://daringfireball.net/projects/markdown/syntax]]
- + reStructuredText语法相关
-   * [可爱的reStructuredText](http://wiki.jerrypeng.me/rest-tjlug/)
-   * [reStructuredText(.rst)语法规则快速入门](http://blog.useasp.net/archive/2014/09/05/rst-file-restructuredtext-markup-syntax-quikstart.aspx)
- + GitHub/git/repo相关
-   * [Git & GitHub 不完全指南](http://segmentfault.com/bookmark/1230000003102652)
-   * [详细的GitHub中文介绍](http://www.worldhello.net/gotgithub/)
-   * [GitHub秘籍](https://github.com/tiimgreen/github-cheat-sheet/blob/master/README.zh-cn.md)
-   * [GitHub在线帮助](https://help.github.com/)
-   * [github-git-cheat-sheet](https://training.github.com/kit/downloads/github-git-cheat-sheet.pdf)
-   * [基于github的团队开发视频](http://tutsplus-media.s3.amazonaws.com/net.tutsplus.com/video/4-Team-Collaboration-With-GitHub.mp4)
-   * [[我们可以用github做啥|github-usages]]
-   * [Repo: Tips & Tricks](http://xda-university.com/as-a-developer/repo-tips-tricks#crayon-568d02e8cbbb1515034006)
-   * [[repo-usage]]
-   * [[repo-git-some-usages]]
- + 开发相关
-   * [android开发相关官方资料](http://source.android.com/source/)
-   * [android开发相关官方中文资料](http://udn.yyuap.com/doc/wiki/project/android-source/)
-   * [android-x86相关信息](http://www.android-x86.org)
-   * [Android代码结构](android source tree)
-   * [Details of android source code](http://elinux.org/Master-android)
-   * [[build-kernel-cmds]]
-   * [[hal-diff-about-two-file|haldiff-about-two-file]]
-   * [[qemu/kvm相关|qemu-kvm-related]]
-   * [Android源代码REPO仓库结构分析](http://blog.csdn.net/luoshengyang/article/details/18195205)
-   * [[opengrok环境搭建]]
-   * [[android-x86小问题tips]]
-
-**相关(Related)**
-* [[gpt相关简介]]
-* [[docker-ubuntu-14.04-for-aosp-5x]]
-* [source.android.com](http://source.android.com)
-* [[tips on using wiki]]
