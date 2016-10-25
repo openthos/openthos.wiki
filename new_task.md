@@ -40,14 +40,10 @@
 - 基于android/linux系统运行状态的用户行为分析/用户行为识别/
 - android/linux GUI apps协同运行机制研究
  - 难点/创新点
-   - linux app<-->android app的数据信息共享,进程间调用的机制
-即能否跨系统(linux与app)实现数据共享,能否跨系统实现activity的调用
-没有看到有类似的Project或论文提过. 有难度, 有挑战
-   - linux app == android app 
-即 linux app意识不到它运行在android环境中,需要在android环境中提供一个完整的GUI运行环境
+   - linux app<-->android app的数据信息共享,进程间调用的机制, 即能否跨系统(linux与app)实现数据共享,能否跨系统实现activity的调用 没有看到有类似的Project或论文提过. 有难度, 有挑战
+   - linux app == android app,即 linux app意识不到它运行在android环境中,需要在android环境中提供一个完整的GUI运行环境
 目前做了一部分工作,但有很大的改进空间
-   - 如果做了1, 2, 如何分析和优化其效率? 能否扩展到跨机器
-更偏研究了. 需要了解各种IPC, data share, RPC, distributed data share机制, 足以做博士课题了.
+   - 如果做了1, 2, 如何分析和优化其效率? 能否扩展到跨机器. 更偏研究了. 需要了解各种IPC, data share, RPC, distributed data share机制, 足以做博士课题了.
 
 - android/linux多模态交互融合技术研究
 - 基于android/linux系统运行状态的应用程序行为
