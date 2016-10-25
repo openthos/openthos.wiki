@@ -13,3 +13,4 @@
    * [List of awesome Android tutorials, videos and tools for performance optimization](https://github.com/Juude/awesome-android-performance)
    * [BlockCanary — 轻松找出Android App界面卡顿元凶](http://blog.zhaiyifan.cn/2016/01/16/BlockCanaryTransparentPerformanceMonitor/)
    * [BlockCanary代码库](https://github.com/markzhai/AndroidPerformanceMonitor)
+   * [Android applications performance testing tool](https://github.com/EverythingMe/probe)
