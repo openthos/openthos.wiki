@@ -67,6 +67,9 @@ PassWord: y48g
    * [GitHub Flavored Markdown语法](https://help.github.com/articles/github-flavored-markdown/)
    * [mastering markdown](https://guides.github.com/features/mastering-markdown/)
    * [[Markdown语法 | http://daringfireball.net/projects/markdown/syntax]]
+ + reStructuredText语法相关
+   * [可爱的reStructuredText](http://wiki.jerrypeng.me/rest-tjlug/)
+   * [reStructuredText(.rst)语法规则快速入门](http://blog.useasp.net/archive/2014/09/05/rst-file-restructuredtext-markup-syntax-quikstart.aspx)
  + GitHub/git/repo相关
    * [Git & GitHub 不完全指南](http://segmentfault.com/bookmark/1230000003102652)
    * [详细的GitHub中文介绍](http://www.worldhello.net/gotgithub/)
