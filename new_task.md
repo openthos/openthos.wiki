@@ -2,6 +2,7 @@
 欢迎有兴趣的各位参与来开发,这是你实现的!
 
 - 改进[openthos wiki文档](https://github.com/openthos/openthos/wiki/Home-zh_CN),让大家更容易使用和开发openthos
+- 让各种你想用的Android开源软件(https://f-droid.org/ 中有各种开源的android app信息)能够在OTO中运行
 - 程序最大化后，标题栏自动隐藏，鼠标到达顶部时自动显示（准备本月底前完成）
 - 状态栏可以自动隐藏（准备本月底前完成）
 - 支持调整分辨率,用户可自行调整（准备本月底前完成）
@@ -25,4 +26,3 @@
 - 实现linux app和android app的数据交换,可以相互拷贝粘贴
 - 安装工具 实现双击即可安装到硬盘或U盘.
 - 任务栏有线及WIFI图标间的切换
-- 让各种你想用的Android开源软件(https://f-droid.org/ 中有各种开源的android app信息)能够在OTO中运行
