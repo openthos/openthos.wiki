@@ -16,6 +16,7 @@
  - [[sysstat主页|http://sebastien.godard.pagesperso-orange.fr/]]
  - [[Dstat: Versatile resource statistics tool|http://dag.wiee.rs/home-made/dstat/]]
  - [[Linux终端下 dstat 监控工具|https://linux.cn/article-3215-1.html]]
+ - [[系统之锹sysdig：Linux服务器监控和排障利器|https://linux.cn/article-4341-1.html]]
  - [[6 quick tools to monitor system resources on Linux|http://www.binarytides.com/linux-system-monitoring-tools/]]
  - [[Linux系统性能和使用活动监控工具 sysstat|http://www.68idc.cn/help/opersys/ubuntu/20141111128090.html]]
  - [[A beautiful web dashboard for Linux|http://linuxdash.afaqtariq.com/]]
