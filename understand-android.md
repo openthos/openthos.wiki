@@ -61,7 +61,7 @@
  * [[Android睡眠唤醒机制--HAL-->Kernel|http://blog.csdn.net/MyArrow/article/details/8137566]]
  * [[Android驱动开发之earlysuspend睡眠模式--实现代码|http://blog.csdn.net/myarrow/article/details/8136018]]
 
-## performance
+## performance-analysis
  * [[Android 系统稳定性 - ANR（一）|http://rayleeya.iteye.com/blog/1955652]]
  * [[Android 系统稳定性 - ANR（二）|http://rayleeya.iteye.com/blog/1955657]]
  * [[Android 系统稳定性 - ANR（三）|http://rayleeya.iteye.com/blog/1956056]]
@@ -70,6 +70,14 @@
  * [[Android 性能优化（一）|http://rayleeya.iteye.com/blog/1961005]]
  * [[Android最佳实践之响应灵敏性|http://rayleeya.iteye.com/blog/940086]]
  * [[Android 性能优化典范系列文章|http://mp.weixin.qq.com/s?__biz=MzA4MzEwOTkyMQ==&mid=2667376274&idx=1&sn=b35396dc9e2749da076b94979c9c5424&chksm=84f33fdcb384b6cac52b98a29cf379178afe69d6761e92b4b7ad35627c722ac3dbf6887a28c7&mpshare=1&scene=1&srcid=1011ObiSQI9cClmRpq89H8XD#rd]]
+
+## memory-analysis
+ * [[GC那些事儿--Android内存优化第一弹|http://www.jianshu.com/p/5db05db4f5ab]]
+ * [[Android是如何管理App内存的--Android内存优化第二弹|http://www.jianshu.com/p/4ad716c72c12]]
+ * [[Android内存分析工具|http://www.oschina.net/question/54100_41316]]
+ * [[Android内存机制分析1——了解Android堆和栈|http://www.cnblogs.com/mythou/p/3202238.html]]
+ * [[Android内存机制分析2——分析APP内存使用情况|http://www.cnblogs.com/mythou/p/3203536.html]]
+ * [[Android内存分析命令|http://gityuan.com/2016/01/02/memory-analysis-command/]]
 
 ## Crash-Analysis
  * [[Android应用如何反馈Crash报告|http://www.cnblogs.com/draem0507/archive/2013/05/25/3099461.html]]
