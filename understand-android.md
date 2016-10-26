@@ -70,7 +70,9 @@
  * [[Android 性能优化（一）|http://rayleeya.iteye.com/blog/1961005]]
  * [[Android最佳实践之响应灵敏性|http://rayleeya.iteye.com/blog/940086]]
  * [[Android 性能优化典范系列文章|http://mp.weixin.qq.com/s?__biz=MzA4MzEwOTkyMQ==&mid=2667376274&idx=1&sn=b35396dc9e2749da076b94979c9c5424&chksm=84f33fdcb384b6cac52b98a29cf379178afe69d6761e92b4b7ad35627c722ac3dbf6887a28c7&mpshare=1&scene=1&srcid=1011ObiSQI9cClmRpq89H8XD#rd]]
-
+ * [[|]]
+ * [[|]]
+ * [[|]]
 ## memory-analysis
  * [[GC那些事儿--Android内存优化第一弹|http://www.jianshu.com/p/5db05db4f5ab]]
  * [[Android是如何管理App内存的--Android内存优化第二弹|http://www.jianshu.com/p/4ad716c72c12]]
