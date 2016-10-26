@@ -14,10 +14,10 @@
 ## system monitor相关
  - [[Linux 性能监测专题|https://linux.cn/topic-linux-system-performance-monitoring.html]]
  - [[sysstat主页|http://sebastien.godard.pagesperso-orange.fr/]]
+ - [[Dstat: Versatile resource statistics tool|http://dag.wiee.rs/home-made/dstat/]]
  - [[6 quick tools to monitor system resources on Linux|http://www.binarytides.com/linux-system-monitoring-tools/]]
  - [[Linux系统性能和使用活动监控工具 sysstat|http://www.68idc.cn/help/opersys/ubuntu/20141111128090.html]]
  - [[A beautiful web dashboard for Linux|http://linuxdash.afaqtariq.com/]]
-
  - [[Linux 性能监控、测试、优化工具|http://www.vpsee.com/2014/09/linux-performance-tools/]]
  - [[监控 Linux 性能的 18 个命令行工具|http://www.oschina.net/translate/command-line-tools-to-monitor-linux-performance]]
  - [[20 Command Line Tools to Monitor Linux Performance|http://www.tecmint.com/command-line-tools-to-monitor-linux-performance/]]
