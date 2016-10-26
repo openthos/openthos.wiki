@@ -7,7 +7,7 @@
 并在 [[https://github.com/openthos]]上看到目前已经存在的一些项目，目前参与的一些[[开发者|developer-list]]，了解他们在干啥。
 
 ## 开始学习
- - 访问[[学习资料|archieves]]中的内容，学习如何用markdown撰写文档，学习git, github的使用，了解android的基本开发.找一台安装了ubuntu linux的机器，开始尝试配置/编译/运行 android-x86吧。
+访问[[学习资料|archieves]]中的内容，学习如何用markdown撰写文档，学习git, github的使用，了解android的基本开发.找一台安装了ubuntu linux的机器，开始尝试配置/编译/运行 android-x86吧。
 
 ## 报告错误
 
