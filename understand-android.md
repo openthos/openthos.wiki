@@ -74,6 +74,7 @@
  * [[性能工具Traceview|http://gityuan.com/2016/01/17/traceview/]]
  * [[性能工具Systrace|http://gityuan.com/2016/01/17/systrace/]]
  * [[Android ANR原理分析|http://gityuan.com/2016/07/02/android-anr/]]
+ * [[Android CPU Memory 资源测试和分析|http://blog.csdn.net/span76/article/details/8849089]]
  
 ## memory-analysis
  * [[GC那些事儿--Android内存优化第一弹|http://www.jianshu.com/p/5db05db4f5ab]]
