@@ -19,13 +19,14 @@
  - [[9-10月计划|oto-monthly-plan-201609_10]]
 
 **开始(Get start)**
-* 新手入门
- + [[基于github的OTO远程开发快速入门|Download_Build_Run_OTO]]
- + [[在实验室中的OTO本地开发快速入门|编译环境搭建指南(Establishing a Build Environment Guide)]]
-* 参与openthos
+
+* 新手参与openthos
  + [[参与步骤|joinus]]
  + [[一些值得尝试实现的小想法|new_task]]
 
+* 开发入门
+ + [[基于github的OTO远程开发快速入门|Download_Build_Run_OTO]]
+ + [[在实验室中的OTO本地开发快速入门|编译环境搭建指南(Establishing a Build Environment Guide)]]
 
 * 开发者(Developers)
  + [[开发者列表|developer list]]
