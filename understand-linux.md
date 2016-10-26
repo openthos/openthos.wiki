@@ -10,3 +10,14 @@
  + [ftrace使用简介（三）](http://www.cnblogs.com/ltfbk/archive/2013/05/18/3085997.html)
  + [ftrace 使用](http://blog.csdn.net/cybertan/article/details/8331180)
  + [使用 ftrace 调试 Linux 内核](http://blog.csdn.net/adaptiver/article/details/7930646)
+
+## system monitor相关
+ - [[Linux 性能监测专题|https://linux.cn/topic-linux-system-performance-monitoring.html]]
+ - [[sysstat主页|http://sebastien.godard.pagesperso-orange.fr/]]
+ - [[6 quick tools to monitor system resources on Linux|http://www.binarytides.com/linux-system-monitoring-tools/]]
+ - [[Linux系统性能和使用活动监控工具 sysstat|http://www.68idc.cn/help/opersys/ubuntu/20141111128090.html]]
+ - [[A beautiful web dashboard for Linux|http://linuxdash.afaqtariq.com/]]
+
+ - [[Linux 性能监控、测试、优化工具|http://www.vpsee.com/2014/09/linux-performance-tools/]]
+ - [[监控 Linux 性能的 18 个命令行工具|http://www.oschina.net/translate/command-line-tools-to-monitor-linux-performance]]
+ - [[linuxperf|http://www.brendangregg.com/linuxperf.html]]
