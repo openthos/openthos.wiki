@@ -22,6 +22,6 @@
  - [[监控 Linux 性能的 18 个命令行工具|http://www.oschina.net/translate/command-line-tools-to-monitor-linux-performance]]
  - [[20 Command Line Tools to Monitor Linux Performance|http://www.tecmint.com/command-line-tools-to-monitor-linux-performance/]]
  - [[linuxperf|http://www.brendangregg.com/linuxperf.html]]
- - [linux-observability-tools](figs／linux-observability-tools.png)
- - [linux-benchmarking-tools](figs／linux-benchmarking-tools.png)
- - [linux-tuning-tools](figs／linux-tuning-tools.png)
+ - ![linux-observability-tools](figs／linux-observability-tools.png)
+ - ![linux-benchmarking-tools](figs／linux-benchmarking-tools.png)
+ - ![linux-tuning-tools](figs／linux-tuning-tools.png)
