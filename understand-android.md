@@ -60,7 +60,8 @@
  * [[Android (Linux) Suspend流程|http://blog.csdn.net/MyArrow/article/details/8837756]]
  * [[Android睡眠唤醒机制--HAL-->Kernel|http://blog.csdn.net/MyArrow/article/details/8137566]]
  * [[Android驱动开发之earlysuspend睡眠模式--实现代码|http://blog.csdn.net/myarrow/article/details/8136018]]
-
+ * [[Android耗电统计算法|http://gityuan.com/2016/01/10/power_rank/]]
+ 
 ## performance-analysis
  * [[Android 系统稳定性 - ANR（一）|http://rayleeya.iteye.com/blog/1955652]]
  * [[Android 系统稳定性 - ANR（二）|http://rayleeya.iteye.com/blog/1955657]]
@@ -70,9 +71,10 @@
  * [[Android 性能优化（一）|http://rayleeya.iteye.com/blog/1961005]]
  * [[Android最佳实践之响应灵敏性|http://rayleeya.iteye.com/blog/940086]]
  * [[Android 性能优化典范系列文章|http://mp.weixin.qq.com/s?__biz=MzA4MzEwOTkyMQ==&mid=2667376274&idx=1&sn=b35396dc9e2749da076b94979c9c5424&chksm=84f33fdcb384b6cac52b98a29cf379178afe69d6761e92b4b7ad35627c722ac3dbf6887a28c7&mpshare=1&scene=1&srcid=1011ObiSQI9cClmRpq89H8XD#rd]]
- * [[|]]
- * [[|]]
- * [[|]]
+ * [[性能工具Traceview|http://gityuan.com/2016/01/17/traceview/]]
+ * [[性能工具Systrace|http://gityuan.com/2016/01/17/systrace/]]
+ * [[Android ANR原理分析|http://gityuan.com/2016/07/02/android-anr/]]
+ 
 ## memory-analysis
  * [[GC那些事儿--Android内存优化第一弹|http://www.jianshu.com/p/5db05db4f5ab]]
  * [[Android是如何管理App内存的--Android内存优化第二弹|http://www.jianshu.com/p/4ad716c72c12]]
@@ -80,6 +82,7 @@
  * [[Android内存机制分析1——了解Android堆和栈|http://www.cnblogs.com/mythou/p/3202238.html]]
  * [[Android内存机制分析2——分析APP内存使用情况|http://www.cnblogs.com/mythou/p/3203536.html]]
  * [[Android内存分析命令|http://gityuan.com/2016/01/02/memory-analysis-command/]]
+ * [[Android LowMemoryKiller原理分析|http://gityuan.com/2016/09/17/android-lowmemorykiller/]]
 
 ## Crash-Analysis
  * [[Android应用如何反馈Crash报告|http://www.cnblogs.com/draem0507/archive/2013/05/25/3099461.html]]
@@ -88,3 +91,17 @@
  * [[android调试crash—反汇编|http://blog.chinaunix.net/uid-24227137-id-2975067.html]]
  * [[自动化测试与持续集成方案--Android crash 收集|https://testerhome.com/topics/2514]]
  * [[Android NDK开发Crash错误定位|http://blog.csdn.net/xyang81/article/details/42319789]]
+ * [[理解Native Crash处理流程|http://gityuan.com/2016/06/25/android-native-crash/]]
+ * [[理解Android Crash处理流程|http://gityuan.com/2016/06/24/app-crash/]]
+ * [[WatchDog工作原理|http://gityuan.com/2016/06/21/watchdog/]]
+   
+## system-analysis
+ * [[dumpsys原理简介|http://gityuan.com/2015/08/22/tool-dumpsys/]] 
+ * [[dumpsys命令用法|http://gityuan.com/2016/05/14/dumpsys-command/]]
+ * [[Android EventLog含义|http://gityuan.com/2016/05/15/event-log/]]
+ * [[Pm命令用法|http://gityuan.com/2016/02/28/pm-command/]]
+ * [[Am命令用法|http://gityuan.com/2016/02/27/am-command/]]
+ * [[ps进程命令|http://gityuan.com/2015/10/11/ps-command/]]
+ * [[adb常用命令笔记|http://gityuan.com/2015/06/28/adb-notes/]]
+
+
