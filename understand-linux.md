@@ -25,4 +25,4 @@
  - ![figs／linux-observability-tools.png](linux-observability-tools)
  - ![linux-benchmarking-tools](figs／linux-benchmarking-tools.png)
  - ![linux-tuning-tools](figs／linux-tuning-tools.png)
- - ![linux-benchmarking-tools](https://github.com/openthos/openthos/wiki/figs／linux-benchmarking-tools.png)
+ - ![linux-benchmarking-tools](https://raw.githubusercontent.com/wiki/openthos/openthos/figs/linux-observability-tools.png)
