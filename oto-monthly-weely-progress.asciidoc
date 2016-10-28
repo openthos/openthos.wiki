@@ -1,3 +1,25 @@
+## Weekly Report 2016-10-24~~~~~~~~~2016-10-28
+
+### Multiwindow/Settings组：
+暂未提交
+
+### Multiwindow/Analysis组：
+暂未提交
+
+### Multiwindow/Systemui组：
+暂未提交
+
+### Launcher组：
+https://github.com/openthos/desktop-analysis/blob/master/%E5%B7%A5%E4%BD%9C%E5%AE%89%E6%8E%92.md
+
+### System-analysis组：
+暂未提交
+
+### Test组：
+https://github.com/openthos/app-testing-results/issues/267
+
+
+
 ## Weekly Report 2016-10-17~2016-10-21
 
 ### Multiwindow/Settings组：
