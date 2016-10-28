@@ -21,7 +21,7 @@
 **开始(Get start)**
 
 * 新手参与openthos
- + [[参与步骤|joinus]]
+ + [[为何参与以及参与步骤|joinus]]
  + [[一些值得尝试实现的小想法|new_task]]
 
 * 开发入门
