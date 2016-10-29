@@ -1,8 +1,12 @@
 
+## linux syscall相关
+ + [The Fascinating World of Linux System Calls ](https://sysdig.com/blog/fascinating-world-linux-system-calls/)
+
 ## kernel panic相关
  + [[kernel panic分析|understand-kernel-panic]]
 
 ## kernel performance相关
+ + []()
 
 ## ftrace相关
  + [ftrace使用简介（一）](http://www.cnblogs.com/ltfbk/archive/2013/05/18/3085985.html)
