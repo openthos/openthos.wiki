@@ -1,4 +1,6 @@
 ## Weekly Report 2016-10-24~~2016-10-28
+### 汇总小结
+- https://github.com/openthos/openthos/blob/master/2016-10-24-28-weekly-report%20.md
 
 ### Multiwindow/Settings组：
 暂未提交
