@@ -6,7 +6,7 @@
  + [[kernel panic分析|understand-kernel-panic]]
 
 ## kernel performance相关
- + []()
+ + [60,000毫秒内对Linux的性能诊断](http://www.oschina.net/translate/linux-performance-analysis-in-60s)
 
 ## ftrace相关
  + [ftrace使用简介（一）](http://www.cnblogs.com/ltfbk/archive/2013/05/18/3085985.html)
