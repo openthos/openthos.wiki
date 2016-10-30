@@ -6,7 +6,7 @@
 [multiwin](https://github.com/openthos/multiwin-analysis)|sys|[11月计划与人员安排] (https://github.com/openthos/multiwin-analysis/blob/master/status-20160731.md)|90% | 3+1
 [hci](https://github.com/openthos/hci-analysis)|sys|[11月计划与人员安排] (https://github.com/openthos/hci-analysis/blob/master/hci-summary.md)|50% | 3+1
 [OTA](https://github.com/openthos/appstore-ota-analysis)|app|[11月计划与人员安排](https://github.com/openthos/appstore-ota-analysis/blob/master/doc/summary/appstore-ota_on_july.md)| 90% |2+1
-[filemanager](https://github.com/openthos/filemanager-analysis)|app|[11月计划与人员安排](https://github.com/openthos/filemanager-analysis/blob/master/README.md)| 40% |2+1
+[filemanager](https://github.com/openthos/filemanager-analysis)|app|[11月计划与人员安排](https://github.com/openthos/oto-filemanager-analysis/blob/master/FileManager%E9%9C%80%E6%B1%82%E6%96%87%E6%A1%A3.md)| 40% |2+1
 [appstore](https://github.com/openthos/appstore-ota-analysis)|app|[11月计划与人员安排](https://github.com/openthos/appstore-ota-analysis/blob/master/doc/summary/appstore.md)| 30% |2+1
 [xposed](https://github.com/openthos/xposed-analysis)|app|[11月计划与人员安排](https://github.com/openthos/xposed-analysis/blob/master/xposed-summary.md)| 20% |2+1
 [SystemUI-Notification](https://github.com/openthos/systemui-analysis)|app|[11月计划与人员安排](https://github.com/openthos/systemui-analysis/blob/master/doc/summary/notification_on_july.md)| 85% |2+1
