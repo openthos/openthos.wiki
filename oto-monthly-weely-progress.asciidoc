@@ -9,7 +9,7 @@ https://github.com/openthos/multiwin-analysis/issues/666
 https://github.com/openthos/multiwin-analysis/issues/672
 
 ### Multiwindow/Systemui组：
-暂未提交
+https://github.com/openthos/multiwin-analysis/issues/670
 
 ### Launcher组：
 https://github.com/openthos/desktop-analysis/blob/master/%E5%B7%A5%E4%BD%9C%E5%AE%89%E6%8E%92.md
