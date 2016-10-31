@@ -6,7 +6,7 @@
 暂未提交
 
 ### Multiwindow/Analysis组：
-暂未提交
+https://github.com/openthos/multiwin-analysis/issues/672
 
 ### Multiwindow/Systemui组：
 暂未提交
