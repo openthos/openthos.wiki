@@ -7,7 +7,11 @@
 * [[Wayland in archlinux|https://wiki.archlinux.org/index.php/Wayland]] 
 * [[Archlinux安装图形界面软件|http://blog.csdn.net/ackjack_niuniu/article/details/12996987]] 
 * [[Pacman 命令详解|http://www.cnblogs.com/shengansong/archive/2011/11/19/2255129.html]]
-
+* [[ArchlinuxCN 镜像使用帮助|https://mirrors.tuna.tsinghua.edu.cn/help/archlinuxcn/]]
+* [[Kernels/Arch Build System (简体中文)|https://wiki.archlinux.org/index.php/Kernels/Arch_Build_System_(%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87)]]
+* [[kernel archlinux|https://wiki.archlinux.org/index.php/Kernels_(%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87)#AUR_.E8.BD.AF.E4.BB.B6.E5.8C.85]]
+* [[Arch Build System (简体中文)|https://wiki.archlinux.org/index.php/Arch_Build_System_(%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87)]]
+* [[Kernels/Traditional compilation|https://wiki.archlinux.org/index.php/Kernels/Traditional_compilation]]
 
 ## misc
 
