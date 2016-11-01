@@ -12,6 +12,7 @@
 * [[kernel archlinux|https://wiki.archlinux.org/index.php/Kernels_(%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87)#AUR_.E8.BD.AF.E4.BB.B6.E5.8C.85]]
 * [[Arch Build System (简体中文)|https://wiki.archlinux.org/index.php/Arch_Build_System_(%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87)]]
 * [[Kernels/Traditional compilation|https://wiki.archlinux.org/index.php/Kernels/Traditional_compilation]]
+* [[Archlinux 从 AUR 源中安装应用|http://www.cnblogs.com/chris-d-nerd/p/5902003.html]]
 
 ## misc
 
