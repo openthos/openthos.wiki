@@ -9,6 +9,7 @@
 
 ## kernel performance相关
  + [60,000毫秒内对Linux的性能诊断](http://www.oschina.net/translate/linux-performance-analysis-in-60s)
+ + [Tales from responsivenessland: why Linux feels slow, and how to fix that](https://rudd-o.com/linux-and-free-software/tales-from-responsivenessland-why-linux-feels-slow-and-how-to-fix-that)
 
 ## ftrace相关
  + [ftrace使用简介（一）](http://www.cnblogs.com/ltfbk/archive/2013/05/18/3085985.html)
