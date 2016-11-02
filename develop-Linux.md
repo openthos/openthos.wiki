@@ -13,6 +13,9 @@
 * [[Arch Build System (简体中文)|https://wiki.archlinux.org/index.php/Arch_Build_System_(%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87)]]
 * [[Kernels/Traditional compilation|https://wiki.archlinux.org/index.php/Kernels/Traditional_compilation]]
 * [[Archlinux 从 AUR 源中安装应用|http://www.cnblogs.com/chris-d-nerd/p/5902003.html]]
+* [[How To Install Antergos Linux|https://itsfoss.com/install-antergos-linux/]]
+* [[Things to do after installing Antergos Arch Linux|https://gist.github.com/joariasl/e58ca997d2581236dc56]]
+* [[antergos archlinux wiki|https://antergos.com/wiki]]
 
 ## misc
 
