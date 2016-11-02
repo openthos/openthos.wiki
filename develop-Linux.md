@@ -26,3 +26,4 @@
 * [[gpt相关简介]]
 * [[docker-ubuntu-14.04-for-aosp-5x]]
 * [[tips on using wiki]]
+* [[ssh + tar 加速远程拷贝|http://blog.csdn.net/anke_pet/article/details/7067926]]
