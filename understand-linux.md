@@ -1,4 +1,5 @@
-
+## Linux状态信息
+ + [[linux状态及原理全剖析|http://blog.csdn.net/chinaclock/article/details/48780625]]
 ## linux syscall相关
  + [The Fascinating World of Linux System Calls ](https://sysdig.com/blog/fascinating-world-linux-system-calls/)
 
