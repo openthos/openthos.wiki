@@ -10,6 +10,7 @@
  + [[kernel panic分析|understand-kernel-panic]]
 
 ## kernel performance相关
+ + [[tutorial: Linux kernel profiling with perf|https://perf.wiki.kernel.org/index.php/Tutorial]]
  + [60,000毫秒内对Linux的性能诊断](http://www.oschina.net/translate/linux-performance-analysis-in-60s)
  + [Tales from responsivenessland: why Linux feels slow, and how to fix that](https://rudd-o.com/linux-and-free-software/tales-from-responsivenessland-why-linux-feels-slow-and-how-to-fix-that)
  + [Red Hat Enterprise Linux 6 Performance Tuning Guide](https://access.redhat.com/documentation/en-US/Red_Hat_Enterprise_Linux/6/html-single/Performance_Tuning_Guide/index.html)
