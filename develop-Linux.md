@@ -18,6 +18,7 @@
 * [[Things to do after installing Antergos Arch Linux|https://gist.github.com/joariasl/e58ca997d2581236dc56]]
 * [[antergos archlinux wiki|https://antergos.com/wiki]]
 * [[Man page (简体中文)|https://wiki.archlinux.org/index.php/Man_page_(%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87)]]
+* [[archilinux应用列表|https://wiki.archlinux.org/index.php/List_of_applications]]
 
 ## misc
 
