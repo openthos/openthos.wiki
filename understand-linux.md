@@ -1,6 +1,7 @@
 ## Linux状态信息与分析
  + [[linux状态及原理全剖析|http://blog.csdn.net/chinaclock/article/details/48780625]]
  + [[牛人Brendan D. Gregg的性能分析资料|http://www.brendangregg.com/]]
+ + [[Examples and hands-on labs for Linux tracing tools workshops|https://github.com/goldshtn/linux-tracing-workshop]]
 
 ## linux syscall相关
  + [The Fascinating World of Linux System Calls ](https://sysdig.com/blog/fascinating-world-linux-system-calls/)
