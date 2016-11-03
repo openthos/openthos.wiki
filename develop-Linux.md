@@ -16,6 +16,7 @@
 * [[How To Install Antergos Linux|https://itsfoss.com/install-antergos-linux/]]
 * [[Things to do after installing Antergos Arch Linux|https://gist.github.com/joariasl/e58ca997d2581236dc56]]
 * [[antergos archlinux wiki|https://antergos.com/wiki]]
+* [[Man page (简体中文)|https://wiki.archlinux.org/index.php/Man_page_(%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87)]]
 
 ## misc
 
