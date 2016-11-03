@@ -20,6 +20,11 @@
 
 **开始(Get start)**
 
+* 社区帮助文档（关于安装，使用等方面的帮助信息）
+ + [[OTO安装|https://github.com/openthos/community-analysis/wiki/%E5%AE%89%E8%A3%85]]
+ + [[OTO准备&编译|https://github.com/openthos/community-analysis/wiki/%E5%87%86%E5%A4%87&%E7%BC%96%E8%AF%91]]
+ + [[OTO-FAQ|https://github.com/openthos/community-analysis/wiki/FAQ]]
+
 * 新手参与openthos
  + [[为何参与以及参与步骤|joinus]]
  + [[一些值得尝试实现的小想法|new_task]]
