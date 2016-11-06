@@ -55,7 +55,7 @@
 
 ## Linux交互性评价
  - [[Linux下12款主流桌面环境（含窗口管理器）测评打分|http://www.lulinux.com/archives/444]]
+ - [[Wayland Rendering Analysis Tool|https://wiki.tizen.org/wiki/Wayland_Rendering_Analysis_Tool]]
 
 ## Linux交互加速
  - [[z - jump around|https://github.com/rupa/z]]
- - [[Wayland Rendering Analysis Tool|https://wiki.tizen.org/wiki/Wayland_Rendering_Analysis_Tool]]
