@@ -10,11 +10,13 @@
  + [[kernel panic分析|understand-kernel-panic]]
 
 ## kernel performance相关
- + [[tutorial: Linux kernel profiling with perf|https://perf.wiki.kernel.org/index.php/Tutorial]]
  + [60,000毫秒内对Linux的性能诊断](http://www.oschina.net/translate/linux-performance-analysis-in-60s)
  + [Tales from responsivenessland: why Linux feels slow, and how to fix that](https://rudd-o.com/linux-and-free-software/tales-from-responsivenessland-why-linux-feels-slow-and-how-to-fix-that)
  + [Red Hat Enterprise Linux 6 Performance Tuning Guide](https://access.redhat.com/documentation/en-US/Red_Hat_Enterprise_Linux/6/html-single/Performance_Tuning_Guide/index.html)
 
+## perf相关
+ + [[tutorial: Linux kernel profiling with perf|https://perf.wiki.kernel.org/index.php/Tutorial]]
+ 
 ## ftrace相关
  + [ftrace使用简介（一）](http://www.cnblogs.com/ltfbk/archive/2013/05/18/3085985.html)
  + [ftrace使用简介（二）](http://www.cnblogs.com/ltfbk/archive/2013/05/18/3085992.html)
@@ -33,6 +35,13 @@
  + [[eBPF编程|http://www.it165.net/pro/html/201603/62143.html]]
  + [[ Linux内核工程导论——网络：Filter（LSF、BPF、eBPF）|http://blog.csdn.net/ljy1988123/article/details/50444693]]
  + [[dive into bpf|https://qmonnet.github.io/whirl-offload/2016/09/01/dive-into-bpf/]]
+
+## systemtap相关
+ + [[Systemtap tutorial|https://sourceware.org/systemtap/tutorial/]]
+ + [[SystemTap Beginners Guide|https://sourceware.org/systemtap/SystemTap_Beginners_Guide/]]
+ + [[SystemTap Language Reference|https://sourceware.org/systemtap/langref/]]
+ + [[SystemTap Tapset Reference Manual|https://sourceware.org/systemtap/tapsets/]]
+ + [[SystemTap examples|https://sourceware.org/systemtap/examples/keyword-index.html]]
 
 ## system monitor相关
  - [[Linux 性能监测专题|https://linux.cn/topic-linux-system-performance-monitoring.html]]
