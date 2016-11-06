@@ -111,6 +111,7 @@
 
 ### performance
  * [[Anatomizing Application Performance Differences on Smartphones|http://sing.stanford.edu/cs303-sp11/papers/r16-smartphones.pdf]]
+ * [[Booting browsing and streaming time profiling and bottleneck analysis on android-based systems|https://www.semanticscholar.org/paper/Booting-browsing-and-streaming-time-profiling-and-Lin-Ho/832cda3923e87639161ab33498f1e4f4a3cb8236]]
 
 ### human behavior
  * [[Diversity in Smartphone Usage|http://research.microsoft.com/en-us/um/people/srikanth/data/mobi155-falaki.pdf]]
