@@ -107,3 +107,7 @@
  * [[adb常用命令笔记|http://gityuan.com/2015/06/28/adb-notes/]]
 
 
+## papers
+
+### performance
+ * [[Anatomizing Application Performance Differences on Smartphones|http://sing.stanford.edu/cs303-sp11/papers/r16-smartphones.pdf]]
