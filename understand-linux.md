@@ -62,6 +62,14 @@
  - ![linux-benchmarking-tools](https://raw.githubusercontent.com/wiki/openthos/openthos/figs/linux-benchmarking-tools.png)
  - ![linux-tuning-tools](https://raw.githubusercontent.com/wiki/openthos/openthos/figs/linux-tuning-tools.png)
 
+## Wayland相关
+ - [[wayland Official Site |https://wayland.freedesktop.org/]]
+ - [[The Hello Wayland Tutorial|http://www.aichengxu.com/view/24566890]]
+ - [[Wayland Protocol|https://wayland.freedesktop.org/docs/pdf/Documentation-1.3-Wayland-en-US.pdf]]
+ - [[Wayland Architecture|https://wayland.freedesktop.org/architecture.html]]
+ - [[Wayland_Rendering_Analysis_Tool|https://wiki.tizen.org/wiki/Wayland_Rendering_Analysis_Tool]]
+
+
 ## Linux交互性评价
  - [[Linux下12款主流桌面环境（含窗口管理器）测评打分|http://www.lulinux.com/archives/444]]
  - [[Wayland Rendering Analysis Tool|https://wiki.tizen.org/wiki/Wayland_Rendering_Analysis_Tool]]
