@@ -111,3 +111,6 @@
 
 ### performance
  * [[Anatomizing Application Performance Differences on Smartphones|http://sing.stanford.edu/cs303-sp11/papers/r16-smartphones.pdf]]
+
+### human behavior
+ * [[Diversity in Smartphone Usage|http://research.microsoft.com/en-us/um/people/srikanth/data/mobi155-falaki.pdf]]
