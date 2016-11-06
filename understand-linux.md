@@ -78,7 +78,7 @@
  - [[wayland helloworld (二) 之Wayland鼠标消息|http://blog.csdn.net/goodboychina/article/details/26080693?locationNum=1&fps=1]]
  - [[ Wayland helloworld (三)之Wayland键盘消息|http://blog.csdn.net/goodboychina/article/details/26082877]]
  - [[Wayland helloworld (四)之窗口显示|http://blog.csdn.net/goodboychina/article/details/26083813]]
- - [[第一个Wayland程序 http://blog.csdn.net/goodboychina/article/details/26702359|]]
+ - [[第一个Wayland程序|http://blog.csdn.net/goodboychina/article/details/26702359|]]
  - [[libhybris及EGL Platform-在Glibc生态中重用Android的驱动 |http://blog.csdn.net/jinzhuojun/article/details/41412587]]
 
 ## Linux交互性评价
