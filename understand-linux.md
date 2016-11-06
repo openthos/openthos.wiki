@@ -71,8 +71,8 @@
  - [[高层输入子系统libinput|https://www.freedesktop.org/wiki/Software/libinput/]]
  - [[底层输入子系统libevdev|https://www.freedesktop.org/wiki/Software/libevdev/]]
  - [[Wayland与Weston简介|http://blog.csdn.net/jinzhuojun/article/details/47290707]]
- - [[Wayland (一) Building|]]
- - [[Wayland (二) 代码结构 [FW]|]]
+ - [[Wayland (一) Building|http://www.cnblogs.com/bouygues/p/5684216.html]]
+ - [[Wayland (二) 代码结构|http://www.cnblogs.com/bouygues/p/5687302.html]]
  - [[Wayland (三) Wayland中的跨进程过程调用浅析 |http://blog.csdn.net/jinzhuojun/article/details/40264449]]
 
 ## Linux交互性评价
