@@ -52,3 +52,7 @@
  - ![linux-observability-tools](https://raw.githubusercontent.com/wiki/openthos/openthos/figs/linux-observability-tools.png)
  - ![linux-benchmarking-tools](https://raw.githubusercontent.com/wiki/openthos/openthos/figs/linux-benchmarking-tools.png)
  - ![linux-tuning-tools](https://raw.githubusercontent.com/wiki/openthos/openthos/figs/linux-tuning-tools.png)
+
+## Linux交互性评价
+ - [[Linux下12款主流桌面环境（含窗口管理器）测评打分|http://www.lulinux.com/archives/444]]
+ 
