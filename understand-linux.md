@@ -74,6 +74,7 @@
  - [[Wayland (一) Building|http://www.cnblogs.com/bouygues/p/5684216.html]]
  - [[Wayland (二) 代码结构|http://www.cnblogs.com/bouygues/p/5687302.html]]
  - [[Wayland (三) Wayland中的跨进程过程调用浅析 |http://blog.csdn.net/jinzhuojun/article/details/40264449]]
+ - [[libhybris及EGL Platform-在Glibc生态中重用Android的驱动 |http://blog.csdn.net/jinzhuojun/article/details/41412587]]
 
 ## Linux交互性评价
  - [[Linux下12款主流桌面环境（含窗口管理器）测评打分|http://www.lulinux.com/archives/444]]
