@@ -62,7 +62,7 @@
  - ![linux-benchmarking-tools](https://raw.githubusercontent.com/wiki/openthos/openthos/figs/linux-benchmarking-tools.png)
  - ![linux-tuning-tools](https://raw.githubusercontent.com/wiki/openthos/openthos/figs/linux-tuning-tools.png)
 
-## Wayland相关
+## Wayland (next X windows)相关
  - [[wayland Official Site |https://wayland.freedesktop.org/]]
  - [[The Hello Wayland Tutorial|http://www.aichengxu.com/view/24566890]]
  - [[Wayland Protocol|https://wayland.freedesktop.org/docs/pdf/Documentation-1.3-Wayland-en-US.pdf]]
@@ -74,6 +74,11 @@
  - [[Wayland (一) Building|http://www.cnblogs.com/bouygues/p/5684216.html]]
  - [[Wayland (二) 代码结构|http://www.cnblogs.com/bouygues/p/5687302.html]]
  - [[Wayland (三) Wayland中的跨进程过程调用浅析 |http://blog.csdn.net/jinzhuojun/article/details/40264449]]
+ - [[wayland helloworld (一) |http://blog.csdn.net/goodboychina/article/details/26080693?locationNum=1&fps=1]]
+ - [[wayland helloworld (二) 之Wayland鼠标消息|http://blog.csdn.net/goodboychina/article/details/26080693?locationNum=1&fps=1]]
+ - [[ Wayland helloworld (三)之Wayland键盘消息|http://blog.csdn.net/goodboychina/article/details/26082877]]
+ - [[Wayland helloworld (四)之窗口显示|http://blog.csdn.net/goodboychina/article/details/26083813]]
+ - [[第一个Wayland程序 http://blog.csdn.net/goodboychina/article/details/26702359|]]
  - [[libhybris及EGL Platform-在Glibc生态中重用Android的驱动 |http://blog.csdn.net/jinzhuojun/article/details/41412587]]
 
 ## Linux交互性评价
