@@ -16,7 +16,8 @@
 
 ## perf相关
  + [[tutorial: Linux kernel profiling with perf|https://perf.wiki.kernel.org/index.php/Tutorial]]
- 
+ + [[perf使用相关记录|perf-usecase.md]]
+
 ## ftrace相关
  + [ftrace使用简介（一）](http://www.cnblogs.com/ltfbk/archive/2013/05/18/3085985.html)
  + [ftrace使用简介（二）](http://www.cnblogs.com/ltfbk/archive/2013/05/18/3085992.html)
