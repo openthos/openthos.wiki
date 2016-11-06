@@ -70,6 +70,10 @@
  - [[Wayland_Rendering_Analysis_Tool|https://wiki.tizen.org/wiki/Wayland_Rendering_Analysis_Tool]]
  - [[高层输入子系统libinput|https://www.freedesktop.org/wiki/Software/libinput/]]
  - [[底层输入子系统libevdev|https://www.freedesktop.org/wiki/Software/libevdev/]]
+ - [[Wayland与Weston简介|http://blog.csdn.net/jinzhuojun/article/details/47290707]]
+ - [[Wayland (一) Building|]]
+ - [[Wayland (二) 代码结构 [FW]|]]
+ - [[Wayland (三) Wayland中的跨进程过程调用浅析 |http://blog.csdn.net/jinzhuojun/article/details/40264449]]
 
 ## Linux交互性评价
  - [[Linux下12款主流桌面环境（含窗口管理器）测评打分|http://www.lulinux.com/archives/444]]
