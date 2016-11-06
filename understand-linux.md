@@ -58,3 +58,4 @@
 
 ## Linux交互加速
  - [[z - jump around|https://github.com/rupa/z]]
+ - [[Wayland Rendering Analysis Tool|https://wiki.tizen.org/wiki/Wayland_Rendering_Analysis_Tool]]
