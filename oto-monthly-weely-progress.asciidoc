@@ -1,3 +1,24 @@
+## Weekly Report 2016-10-31~2016-11-4
+
+### Multiwindow/Settings组：
+
+
+### Multiwindow/Analysis组：
+
+
+### Multiwindow/Systemui组：
+
+
+### Launcher组：
+https://github.com/openthos/desktop-analysis/blob/master/%E5%B7%A5%E4%BD%9C%E5%AE%89%E6%8E%92.md
+
+### System-analysis组：
+
+
+### Test组：
+
+
+
 ## 会议纪要 2016-11-4
 ### 2016-11-7~11-工作计划
 - https://github.com/openthos/openthos/blob/master/2016-11-4%E4%BC%9A%E8%AE%AE%E7%BA%AA%E8%A6%81.md
