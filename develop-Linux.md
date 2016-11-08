@@ -21,6 +21,8 @@
 * [[archilinux应用列表|https://wiki.archlinux.org/index.php/List_of_applications]]
 
 ## 系统管理
+ * [[深入浅出Docker（一）：Docker核心技术预览|http://www.infoq.com/cn/articles/docker-core-technology-preview]]
+ * [[深入浅出Docker（二）：Docker命令行探秘|www.infoq.com/cn/articles/docker-command-line-quest]]
  * [[ubuntu15.04下安装和使用docker|http://www.cnblogs.com/onepeace/p/4671161.html]]
 
 ## misc
