@@ -1,4 +1,5 @@
 - Tip1 查看man文件... 
+
 nroff -man man/libnet.3 | less 
 
 有时候man文件不在系统目录..这时候就可以用上面的方式来查看非标准的man文件 
