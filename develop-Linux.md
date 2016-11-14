@@ -22,6 +22,11 @@
 
 ## fedora/rhel/centos
 * [[Using an Source RPM|http://vdt.cs.wisc.edu/internal/native/using-srpm.html]]
+* [[linux yum命令详解|http://www.cnblogs.com/chuncn/archive/2010/10/17/1853915.html]]
+* [[安装Fedora 24后必要的设置|http://www.cnblogs.com/probemark/p/5936560.html]] 
+* [[Linux Systemtap，第 1 部分: kprobe|http://www.ibm.com/developerworks/cn/linux/l-cn-systemtap1/index.html]] 
+* [[Linux Systemtap，第 2 部分: DTrace|http://www.ibm.com/developerworks/cn/linux/l-cn-systemtap2/index.html]] 
+* [[Linux Systemtap，第 3 部分: systemtap|http://www.ibm.com/developerworks/cn/linux/l-cn-systemtap3/index.html]] 
 
 
 ## 系统管理
