@@ -20,6 +20,10 @@
 * [[Man page (简体中文)|https://wiki.archlinux.org/index.php/Man_page_(%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87)]]
 * [[archilinux应用列表|https://wiki.archlinux.org/index.php/List_of_applications]]
 
+## fedora/rhel/centos
+* [[Using an Source RPM|http://vdt.cs.wisc.edu/internal/native/using-srpm.html]]
+
+
 ## 系统管理
  * [[深入浅出Docker（一）：Docker核心技术预览|http://www.infoq.com/cn/articles/docker-core-technology-preview]]
  * [[深入浅出Docker（二）：Docker命令行探秘|http://www.infoq.com/cn/articles/docker-command-line-quest]]
