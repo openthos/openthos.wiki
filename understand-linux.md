@@ -43,6 +43,11 @@
  + [[SystemTap Language Reference|https://sourceware.org/systemtap/langref/]]
  + [[SystemTap Tapset Reference Manual|https://sourceware.org/systemtap/tapsets/]]
  + [[SystemTap examples|https://sourceware.org/systemtap/examples/keyword-index.html]]
+ + [[latencytop深度了解你的Linux系统的延迟|http://blog.yufeng.info/archives/1239]]
+ + [[Systemtap的另类用法|http://blog.yufeng.info/archives/826]]
+ + [[Systemtap辅助设置tcp_init_cwnd,免对操作系统打Patch|http://blog.yufeng.info/archives/1173]]
+ + [[突破systemtap脚本对资源使用的限制|http://blog.yufeng.info/archives/1213]]
+
 
 ## system monitor相关
  - [[Linux 性能监测专题|https://linux.cn/topic-linux-system-performance-monitoring.html]]
