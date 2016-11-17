@@ -37,6 +37,11 @@
  * [[systemd Debugging|https://freedesktop.org/wiki/Software/systemd/Debugging/#Shutdown_Completes_Eventually]]
  * [[systemd journalctl 中文手册|http://www.jinbuguo.com/systemd/journalctl.html]]
 
+## kernel related
+* [[Linux-4.4-x86_64 内核配置选项简介|http://www.jinbuguo.com/kernel/longterm-linux-kernel-options.html]]
+* [[Linux 内核引导选项简介|http://www.jinbuguo.com/kernel/boot_parameters.html]]
+* [[Linux 设备文件简介|http://www.jinbuguo.com/kernel/device_files.html]]
+
 ## misc
 
 * [[build-kernel-cmds]]
