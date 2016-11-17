@@ -21,8 +21,6 @@
 * [[archilinux应用列表|https://wiki.archlinux.org/index.php/List_of_applications]]
 * [[Verifying GPG Signatures for makepkg|http://jotham-city.com/blog/2015/02/14/verifying-gpg-signatures-for-makepkg/]]
 * [[SystemTap in archlinux|https://wiki.archlinux.org/index.php/SystemTap]]
-* [[|]]
-
 
 ## fedora/rhel/centos
 * [[Using an Source RPM|http://vdt.cs.wisc.edu/internal/native/using-srpm.html]]
