@@ -19,6 +19,10 @@
 * [[antergos archlinux wiki|https://antergos.com/wiki]]
 * [[Man page (简体中文)|https://wiki.archlinux.org/index.php/Man_page_(%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87)]]
 * [[archilinux应用列表|https://wiki.archlinux.org/index.php/List_of_applications]]
+* [[Verifying GPG Signatures for makepkg|http://jotham-city.com/blog/2015/02/14/verifying-gpg-signatures-for-makepkg/]]
+* [[SystemTap in archlinux|https://wiki.archlinux.org/index.php/SystemTap]]
+* [[|]]
+
 
 ## fedora/rhel/centos
 * [[Using an Source RPM|http://vdt.cs.wisc.edu/internal/native/using-srpm.html]]
