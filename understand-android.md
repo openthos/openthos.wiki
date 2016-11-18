@@ -112,6 +112,8 @@
  * [[Android Audio延迟(latency)|http://blog.csdn.net/njuitjf/article/details/7637003]]
  * [[Android Audio's 10 Millisecond Problem: The Android Audio Path Latency Explainer|http://superpowered.com/androidaudiopathlatency]]
 
+## performance on android
+ * [[Android Performance Case Study|http://www.curious-creature.com/docs/android-performance-case-study-1.html]]
 ## papers
 
 ### performance
