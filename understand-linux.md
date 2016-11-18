@@ -96,4 +96,5 @@
  - [[z - jump around|https://github.com/rupa/z]]
 
 ## Linux Latency
+ -[[low latency in linux kernel|http://www.linuxdevcenter.com/pub/a/linux/2000/11/17/low_latency.html]]
  - [[Measuring latency in the Linux network stack between kernel and user space|https://vilimpoc.org/research/ku-latency/]]
