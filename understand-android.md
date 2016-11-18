@@ -114,6 +114,8 @@
 
 ## performance on android
  * [[Android Performance Case Study|http://www.curious-creature.com/docs/android-performance-case-study-1.html]]
+ * [[Android中app卡顿原因分析示例|http://www.cnblogs.com/zhucai/p/weibo-graphics-performance-analyse.html]] 
+
 ## papers
 
 ### performance
