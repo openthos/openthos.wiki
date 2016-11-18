@@ -6,6 +6,14 @@
 
 然后，重启机器。
 
+注意，与标准的 make install相比，用`pacman -U *.pkg.tar.gz` OR `pacman -U *.pkg.tar`，在/lib/modules/4.8.x/build 不是符号链接。传统方式用的是符号链接，导致在stap的第四步gcc编译中，
+
+`-I"/usr/local/share/systemtap/runtime"` 会成功
+
+`-I/home/chyyuu/develop/build"/usr/local/share/systemtap/runtime"`会出现找不到runtime_defines.h的问题
+
+正确情况
+
 `stap -vvv foo.stp`
 
 第四步的输出
