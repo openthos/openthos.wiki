@@ -110,6 +110,7 @@
  * [[Android 开启 Latencytop|http://www.cnblogs.com/frustrated-wish/p/4883205.html]]
  * [[Android Audio Latency In-Depth|http://www.androidpolice.com/2015/11/13/android-audio-latency-in-depth-its-getting-better-especially-with-the-nexus-5x-and-6p/]]
  * [[Android Audio延迟(latency)|http://blog.csdn.net/njuitjf/article/details/7637003]]
+ * [[Android Audio's 10 Millisecond Problem: The Android Audio Path Latency Explainer|http://superpowered.com/androidaudiopathlatency]]
 
 ## papers
 
