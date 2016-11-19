@@ -48,7 +48,7 @@
  + [[Systemtap辅助设置tcp_init_cwnd,免对操作系统打Patch|http://blog.yufeng.info/archives/1173]]
  + [[突破systemtap脚本对资源使用的限制|http://blog.yufeng.info/archives/1213]]
  + [[archlinux编译使用systemtap]]
-
+ + [[ubuntu安装使用systemtap|https://wiki.ubuntu.com/Kernel/Systemtap]]
 
 ## system monitor相关
  - [[Linux 性能监测专题|https://linux.cn/topic-linux-system-performance-monitoring.html]]
