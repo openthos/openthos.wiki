@@ -3,6 +3,7 @@
  + [[牛人Brendan D. Gregg的性能分析资料|http://www.brendangregg.com/]]
  + [[Examples and hands-on labs for Linux tracing tools workshops|https://github.com/goldshtn/linux-tracing-workshop]]
  +  [[Performance Monitoring with PCP and Vector|http://acksyn.org/posts/2015/04/monitoring-with-pcp-and-vector/]]
+ + [[Performance Analysis with Performance Co-Pilot, iPython and pandas|http://pcp.io/docs/guide.html]]
 
 ## linux syscall相关
  + [The Fascinating World of Linux System Calls ](https://sysdig.com/blog/fascinating-world-linux-system-calls/)
