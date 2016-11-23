@@ -52,6 +52,10 @@
  + [[archlinux编译使用systemtap]]
  + [[ubuntu安装使用systemtap|https://wiki.ubuntu.com/Kernel/Systemtap]]
 
+## lkp相关
+ + [[lkp-test code|https://github.com/fengguang/lkp-tests]]
+ + [[lkp-test usage]] 
+
 ## system monitor相关
  - [[Linux 性能监测专题|https://linux.cn/topic-linux-system-performance-monitoring.html]]
  - [[sysstat主页|http://sebastien.godard.pagesperso-orange.fr/]]
