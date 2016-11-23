@@ -32,6 +32,7 @@
 
 ## ubuntu
 * [[安装Ubuntu 16.04后要做的事 |http://blog.csdn.net/skykingf/article/details/45267517]]
+* [[apt-get build-dep命令详解 |http://blog.csdn.net/starflame/article/details/7416311]]
 
 ## 系统管理
  * [[深入浅出Docker（一）：Docker核心技术预览|http://www.infoq.com/cn/articles/docker-core-technology-preview]]
