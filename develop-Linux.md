@@ -30,6 +30,8 @@
 * [[Linux Systemtap，第 2 部分: DTrace|http://www.ibm.com/developerworks/cn/linux/l-cn-systemtap2/index.html]] 
 * [[Linux Systemtap，第 3 部分: systemtap|http://www.ibm.com/developerworks/cn/linux/l-cn-systemtap3/index.html]] 
 
+## ubuntu
+* [[安装Ubuntu 16.04后要做的事 |http://blog.csdn.net/skykingf/article/details/45267517]]
 
 ## 系统管理
  * [[深入浅出Docker（一）：Docker核心技术预览|http://www.infoq.com/cn/articles/docker-core-technology-preview]]
