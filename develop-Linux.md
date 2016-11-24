@@ -31,6 +31,7 @@
 * [[Linux Systemtap，第 3 部分: systemtap|http://www.ibm.com/developerworks/cn/linux/l-cn-systemtap3/index.html]] 
 
 ## ubuntu
+* [[general-need-installed-packages]]
 * [[安装Ubuntu 16.04后要做的事 |http://blog.csdn.net/skykingf/article/details/45267517]]
 * [[apt-get build-dep命令详解 |http://blog.csdn.net/starflame/article/details/7416311]]
 
