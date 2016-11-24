@@ -1,3 +1,7 @@
+- Tip0 jump DIR quickly
+[[z - jump around|https://github.com/rupa/z]]
+
+
 - Tip1 查看man文件... 
 ``` 
 nroff -man man/libnet.3 | less 
