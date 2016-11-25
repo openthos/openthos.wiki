@@ -18,16 +18,11 @@
 
 八.系统设置
 
-九.系统应用
-- 文件管理器
-- 应用商店
-- 命令行终端窗口
-- 下载
-
-十.常用软件
+九.常用软件
 * 办公
  - 谷歌输入法
  - 搜狗输入法
+ - 文件管理器
  - WPS
  - 浏览器
  - 图库 
@@ -41,14 +36,19 @@
  - 网易云音乐  
  - 相机
  - 愤怒的小鸟
+* 工具
+ - 应用商店
+ - 命令行终端窗口
+ - 下载
 
-十一.常用功能
+
+十.常用功能
 - 打印
 - 投影
 
-十二.系统自动升级（OTA）
+十一.系统自动升级（OTA）
 
-十三.其他
+十二.其他
  - 跨应用复制，粘贴
  - 窗口
  - 快捷键使用
@@ -56,7 +56,7 @@
  - 系统控制台
  - [[FAQ|https://github.com/openthos/community-analysis/wiki/FAQ]]  
 
-十四.高级
+十三.高级
  - [[openthos下运行android studio应用|https://github.com/openthos/community-analysis/wiki/openthos%E4%B8%8B%E8%BF%90%E8%A1%8Candroid-stdio%E7%AD%89%E5%9B%BE%E5%BD%A2%E5%BA%94%E7%94%A8]]  
  - [chroot到ubuntu](https://github.com/openthos/community-analysis/wiki/chroot%E5%88%B0ubuntu)
  - [[OTO准备&编译|https://github.com/openthos/community-analysis/wiki/%E5%87%86%E5%A4%87&%E7%BC%96%E8%AF%91]]
