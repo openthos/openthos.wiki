@@ -54,8 +54,8 @@
 
 十三.其他
  - 片选、复制、粘贴
- - 改变窗口大小
  - 快捷键
+ - 改变窗口大小
  - 命令行控制台
  - [[FAQ|https://github.com/openthos/community-analysis/wiki/FAQ]]  
 
