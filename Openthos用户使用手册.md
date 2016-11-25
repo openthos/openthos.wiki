@@ -2,6 +2,7 @@
 一. 安装  
 - [oto_img镜像安装](https://github.com/openthos/community-analysis/wiki/%E5%AE%89%E8%A3%85#install1)    
 - [iso 镜像安装](https://github.com/openthos/community-analysis/wiki/%E5%AE%89%E8%A3%85#install2)   
+
 二.booter界面
 
 三.第一次启动界面
