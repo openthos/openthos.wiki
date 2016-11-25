@@ -7,7 +7,7 @@
 
 三.[首次配置](https://github.com/openthos/firtboot-config-analysis/blob/master/doc/summary/%E7%AC%AC%E4%B8%80%E6%AC%A1%E5%90%AF%E5%8A%A8%E7%95%8C%E9%9D%A2.md)
 
-四.桌面
+四.[桌面](https://github.com/openthos/desktop-analysis/blob/master/Desktop_user_instructions.md)
 
 五.[开始菜单](https://github.com/openthos/systemui-analysis/blob/master/Systemui_use_instructions/StartupMenu_user_instructions.md)
 
