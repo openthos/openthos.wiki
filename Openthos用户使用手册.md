@@ -48,7 +48,7 @@
  - 愤怒的小鸟
 
 十.常用功能
-- 打印
+- [打印](https://github.com/openthos/systemui-analysis/blob/master/Systemui_use_instructions/Printer%E8%AF%B4%E6%98%8E%E4%B9%A6.md)
 - 投影
 - 截屏
 
