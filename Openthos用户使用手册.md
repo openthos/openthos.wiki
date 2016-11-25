@@ -57,7 +57,6 @@
  - 片选、复制、粘贴
  - 改变窗口大小
  - 快捷键
- - 几种关机方法
  - 系统控制台
  - [[FAQ|https://github.com/openthos/community-analysis/wiki/FAQ]]  
 
