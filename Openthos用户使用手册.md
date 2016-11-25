@@ -33,7 +33,9 @@
 十二.OTA升级
 
 十三.其他
-
+ - 跨应用复制，粘贴
+ - 窗口resize
+ 
 十四.高级
  - [[openthos下运行android studio应用|https://github.com/openthos/community-analysis/wiki/openthos%E4%B8%8B%E8%BF%90%E8%A1%8Candroid-stdio%E7%AD%89%E5%9B%BE%E5%BD%A2%E5%BA%94%E7%94%A8]]
  
