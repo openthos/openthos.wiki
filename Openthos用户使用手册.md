@@ -3,7 +3,7 @@
 - [oto_img镜像安装](https://github.com/openthos/community-analysis/wiki/%E5%AE%89%E8%A3%85#install1)    
 - [iso 镜像安装](https://github.com/openthos/community-analysis/wiki/%E5%AE%89%E8%A3%85#install2)   
 
-二.Boot界面
+二.启动界面
 
 三.第一次启动界面
 
@@ -28,7 +28,7 @@
 * 办公
  - 谷歌输入法
  - 搜狗输入法
- - wps
+ - WPS
  - 浏览器
  - 图库 
  - 微信
@@ -36,7 +36,7 @@
  - 文本编译器
 * 娱乐
  - 泰捷视频
- - vlc
+ - VLC
  - 本地音乐
  - 网易云音乐  
  - 相机
