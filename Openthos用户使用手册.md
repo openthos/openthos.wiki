@@ -1,7 +1,7 @@
 ## 目录  
 一. 安装  
-- [oto_img镜像安装](https://github.com/openthos/community-analysis/wiki/%E5%AE%89%E8%A3%85#install1)    
-- [iso 镜像安装](https://github.com/openthos/community-analysis/wiki/%E5%AE%89%E8%A3%85#install2)   
+- [支持自动升级的镜像安装](https://github.com/openthos/community-analysis/wiki/%E5%AE%89%E8%A3%85#install1)    
+- [传统镜像安装](https://github.com/openthos/community-analysis/wiki/%E5%AE%89%E8%A3%85#install2)   
 
 二.开机界面
 
