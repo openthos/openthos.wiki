@@ -22,13 +22,13 @@
 * 办公
  - 文件管理器
  - [浏览器](https://github.com/openthos/app-testing-results/blob/master/APP_USER/%E6%B5%8F%E8%A7%88%E5%99%A8_%E4%BD%BF%E7%94%A8%E6%89%8B%E5%86%8C.md)
- - [谷歌输入法]()
- - [搜狗输入法]()
+ - [谷歌输入法](https://github.com/openthos/app-testing-results/blob/master/APP_USER/%E8%B0%B7%E6%AD%8C%E8%BE%93%E5%85%A5%E6%B3%95_%E4%BD%BF%E7%94%A8%E6%89%8B%E5%86%8C.md)
+ - [搜狗输入法](https://github.com/openthos/app-testing-results/blob/master/APP_USER/%E6%90%9C%E7%8B%97%E8%BE%93%E5%85%A5%E6%B3%95_%E4%BD%BF%E7%94%A8%E6%89%8B%E5%86%8C.md)
  - [WPS 邮箱](https://github.com/openthos/community-analysis/blob/master/using-instractions/WPS%20%E9%82%AE%E7%AE%B1.md)
  - [WPS Office](https://github.com/openthos/community-analysis/blob/master/using-instractions/wps.md)
  - [微软 Office](https://github.com/openthos/community-analysis/tree/master/using-instractions)
- - [图库]()
- - [微信]()
+ - [图库](https://github.com/openthos/app-testing-results/blob/master/APP_USER/%E5%9B%BE%E5%BA%93_%E4%BD%BF%E7%94%A8%E6%89%8B%E5%86%8C.md)
+ - [微信](https://github.com/openthos/community-analysis/blob/master/using-instractions/%E5%BE%AE%E4%BF%A1.md)
  - [QQ](https://github.com/openthos/community-analysis/blob/master/using-instractions/QQ.md)
 
 * 工具
@@ -43,13 +43,13 @@
  - [VLC播放器](https://github.com/openthos/app-testing-results/blob/master/APP_USER/VLC_%E4%BD%BF%E7%94%A8%E6%89%8B%E5%86%8C.md)
  - [本地音乐](https://github.com/openthos/app-testing-results/blob/master/APP_USER/%E9%9F%B3%E4%B9%90_%E4%BD%BF%E7%94%A8%E6%89%8B%E5%86%8C.md)
  - [网易云音乐](https://github.com/openthos/app-testing-results/blob/master/APP_USER/%E7%BD%91%E6%98%93%E4%BA%91%E9%9F%B3%E4%B9%90_%E4%BD%BF%E7%94%A8%E6%89%8B%E5%86%8C.md)  
- - [相机（照相摄像）]()
+ - [相机（照相摄像）](https://github.com/openthos/community-analysis/blob/master/using-instractions/%E7%9B%B8%E6%9C%BA.md)
  - [耳机、麦克风]()
  - [愤怒的小鸟](https://github.com/openthos/app-testing-results/blob/master/APP_USER/%E6%84%A4%E6%80%92%E7%9A%84%E5%B0%8F%E9%B8%9F_%E4%BD%BF%E7%94%A8%E6%89%8B%E5%86%8C.md)
 
 十.常用功能
 - [打印](https://github.com/openthos/systemui-analysis/blob/master/Systemui_use_instructions/Printer%E8%AF%B4%E6%98%8E%E4%B9%A6.md)
-- 投影
+- [投影](https://github.com/openthos/community-analysis/blob/master/using-instractions/%E6%8A%95%E5%BD%B1.md)
 - 截屏
 
 十一.系统升级
