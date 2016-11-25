@@ -1,7 +1,7 @@
 ## 目录  
 一. 安装  
-- [支持自动升级的镜像安装](https://github.com/openthos/community-analysis/wiki/%E5%AE%89%E8%A3%85#install1)    
-- [传统镜像安装](https://github.com/openthos/community-analysis/wiki/%E5%AE%89%E8%A3%85#install2)   
+- [带自动升级的安装](https://github.com/openthos/community-analysis/wiki/%E5%AE%89%E8%A3%85#install1)    
+- [传统安装](https://github.com/openthos/community-analysis/wiki/%E5%AE%89%E8%A3%85#install2)   
 
 二.开机界面
 
@@ -39,7 +39,7 @@
 
 * 娱乐
  - 泰捷视频
- - VLC
+ - VLC播放器
  - 本地音乐
  - 网易云音乐  
  - 相机（照相摄像）
