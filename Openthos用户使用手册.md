@@ -22,10 +22,16 @@
 - 文件管理器
 - 应用商店
 
-十.常用办公软件
-- wps
-- 文本编译器
-- 浏览器
+十.常用软件
+* 办公
+ - wps
+ - 文本编译器
+ - 浏览器
+ - 微信
+ - QQ
+* 娱乐
+ - 泰捷视频
+ - Angry Birds
 
 十一.常用功能
 - 打印
@@ -36,6 +42,8 @@
 十三.其他
  - 跨应用复制，粘贴
  - 窗口resize
+ - 快捷键使用
+ - 几种关机方法
  
 十四.高级
  - [[openthos下运行android studio应用|https://github.com/openthos/community-analysis/wiki/openthos%E4%B8%8B%E8%BF%90%E8%A1%8Candroid-stdio%E7%AD%89%E5%9B%BE%E5%BD%A2%E5%BA%94%E7%94%A8]]
