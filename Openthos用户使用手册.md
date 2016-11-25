@@ -66,7 +66,7 @@
  - [使用Linux](https://github.com/openthos/community-analysis/wiki/chroot%E5%88%B0ubuntu)
  - [[源码下载编译安装|https://github.com/openthos/community-analysis/wiki/%E5%87%86%E5%A4%87&%E7%BC%96%E8%AF%91]]
 
-十五.[[FAQ|https://github.com/openthos/community-analysis/wiki/FAQ]]  
+十五.[[常见问题解答（FAQ）|https://github.com/openthos/community-analysis/wiki/FAQ]]  
 
 
 
