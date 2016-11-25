@@ -21,6 +21,7 @@
 **开始(Get start)**
 
 * 社区帮助文档（关于安装，使用等方面的帮助信息）
+ + [[Openthos用户使用手册|https://github.com/openthos/openthos/wiki/Openthos%E7%94%A8%E6%88%B7%E4%BD%BF%E7%94%A8%E6%89%8B%E5%86%8C]]
  + [[OTO安装|https://github.com/openthos/community-analysis/wiki/%E5%AE%89%E8%A3%85]]
  + [[OTO准备&编译|https://github.com/openthos/community-analysis/wiki/%E5%87%86%E5%A4%87&%E7%BC%96%E8%AF%91]]
  + [[OTO-FAQ|https://github.com/openthos/community-analysis/wiki/FAQ]]
