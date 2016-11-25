@@ -16,7 +16,7 @@
 七.[通知栏](https://github.com/openthos/systemui-analysis/blob/master/Systemui_use_instructions/NotificationBar%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E.md)
 
 
-八.系统设置
+八.[系统设置](https://github.com/openthos/setting-analysis/blob/master/%E7%B3%BB%E7%BB%9F%E8%AE%BE%E7%BD%AE.md)
 
 九.常用软件
 * 办公
