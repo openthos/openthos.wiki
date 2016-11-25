@@ -21,20 +21,20 @@
 九.常用软件
 * 办公
  - 文件管理器
- - 浏览器
- - 谷歌输入法
- - 搜狗输入法
- - WPS 邮箱
- - WPS Office
- - 微软 Office
- - 图库 
- - 微信
- - QQ
+ - [浏览器]()
+ - [谷歌输入法]()
+ - [搜狗输入法]()
+ - [WPS 邮箱](https://github.com/openthos/community-analysis/blob/master/using-instractions/WPS%20%E9%82%AE%E7%AE%B1.md)
+ - [WPS Office](https://github.com/openthos/community-analysis/blob/master/using-instractions/wps.md)
+ - [微软 Office](https://github.com/openthos/community-analysis/tree/master/using-instractions)
+ - [图库]()
+ - [微信]()
+ - [QQ](https://github.com/openthos/community-analysis/blob/master/using-instractions/QQ.md)
 
 * 工具
  - 应用商店
- - 豌豆夹
- - 下载（下载管理）
+ - [豌豆夹]()
+ - [下载（下载管理）](https://github.com/openthos/community-analysis/blob/master/using-instractions/%E4%B8%8B%E8%BD%BD.md)
  - [终端模拟器](https://github.com/openthos/multiwin-analysis/blob/master/doc/lb/OtoTernminal%E4%BD%BF%E7%94%A8%E6%89%8B%E5%86%8C.md)
  - 计算器、时钟...
 
