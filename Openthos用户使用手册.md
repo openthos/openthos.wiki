@@ -26,10 +26,10 @@
 * 办公
  - wps
  - Terminal
- - 文本编译器
  - 浏览器
  - 微信
  - QQ
+ - 文本编译器
 * 娱乐
  - 泰捷视频
  - Angry Birds
