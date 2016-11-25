@@ -3,9 +3,9 @@
 - [带自动升级的安装](https://github.com/openthos/community-analysis/wiki/%E5%AE%89%E8%A3%85#install1)    
 - [传统安装](https://github.com/openthos/community-analysis/wiki/%E5%AE%89%E8%A3%85#install2)   
 
-二.开机界面
+二.开机
 
-三.第一次启动设置
+三.第一次配置
 
 四.桌面
 
@@ -33,9 +33,9 @@
 * 工具
  - 应用商店
  - 豌豆夹
- - 下载（下载任务管理）
+ - 下载（下载管理）
  - 终端模拟器
- - 其他（计算器、时钟...）
+ - 计算器、时钟...
 
 * 娱乐
  - 泰捷视频
@@ -51,22 +51,22 @@
 - 投影
 - 截屏
 
-十一.系统自动升级（OTA）
+十一.系统升级（OTA）
 
-十二.电源（关机、锁定...）
+十二.关机（重启、锁定...）
 
-十三.使用技巧
+十三.技巧
  - 快捷键
  - 片选、复制、粘贴
- - 改变窗口大小
+ - 改变窗口尺寸
  - 命令行控制台
 
-十四.高级特性
+十四.高级
  - [[运行Android Studio|https://github.com/openthos/community-analysis/wiki/openthos%E4%B8%8B%E8%BF%90%E8%A1%8Candroid-stdio%E7%AD%89%E5%9B%BE%E5%BD%A2%E5%BA%94%E7%94%A8]]  
  - [使用Linux](https://github.com/openthos/community-analysis/wiki/chroot%E5%88%B0ubuntu)
  - [[系统源码下载|https://github.com/openthos/community-analysis/wiki/%E5%87%86%E5%A4%87&%E7%BC%96%E8%AF%91]]
 
-十五.[[常见问题解答（FAQ）|https://github.com/openthos/community-analysis/wiki/FAQ]]  
+十五.[[问答（FAQ）|https://github.com/openthos/community-analysis/wiki/FAQ]]  
 
 
 
