@@ -26,6 +26,8 @@
 
 十.常用软件
 * 办公
+ - 谷歌输入法
+ - 搜狗输入法
  - wps
  - 浏览器
  - 图库 
@@ -34,12 +36,11 @@
  - 文本编译器
 * 娱乐
  - 泰捷视频
- - Angry Birds
  - vlc
- - 音乐
-   - 本地音乐
-   - 网易云音乐  
+ - 本地音乐
+ - 网易云音乐  
  - 相机
+ - Angry Birds
 
 十一.常用功能
 - 打印
@@ -52,7 +53,7 @@
  - 窗口resize
  - 快捷键使用
  - 几种关机方法
- - ALT+F1/F7
+ - 控制台与UI之间的切换
  - [[OTO-FAQ|https://github.com/openthos/community-analysis/wiki/FAQ]]  
 
 十四.高级
