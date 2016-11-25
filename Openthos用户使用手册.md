@@ -62,9 +62,9 @@
  - 命令行控制台
 
 十四.高级
- - [[openthos下运行android studio应用|https://github.com/openthos/community-analysis/wiki/openthos%E4%B8%8B%E8%BF%90%E8%A1%8Candroid-stdio%E7%AD%89%E5%9B%BE%E5%BD%A2%E5%BA%94%E7%94%A8]]  
- - [chroot到ubuntu](https://github.com/openthos/community-analysis/wiki/chroot%E5%88%B0ubuntu)
- - [[OTO准备&编译|https://github.com/openthos/community-analysis/wiki/%E5%87%86%E5%A4%87&%E7%BC%96%E8%AF%91]]
+ - [[运行Android Studio|https://github.com/openthos/community-analysis/wiki/openthos%E4%B8%8B%E8%BF%90%E8%A1%8Candroid-stdio%E7%AD%89%E5%9B%BE%E5%BD%A2%E5%BA%94%E7%94%A8]]  
+ - [使用Linux](https://github.com/openthos/community-analysis/wiki/chroot%E5%88%B0ubuntu)
+ - [[源码下载编译安装|https://github.com/openthos/community-analysis/wiki/%E5%87%86%E5%A4%87&%E7%BC%96%E8%AF%91]]
 
 十五.[[FAQ|https://github.com/openthos/community-analysis/wiki/FAQ]]  
 
