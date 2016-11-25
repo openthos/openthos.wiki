@@ -20,7 +20,7 @@
 
 九.常用软件
 * 办公
- - 文件管理器
+ - [文件管理器](https://github.com/openthos/oto-filemanager-analysis/blob/master/filemanager_user_instructions.md)
  - [浏览器](https://github.com/openthos/app-testing-results/blob/master/APP_USER/%E6%B5%8F%E8%A7%88%E5%99%A8_%E4%BD%BF%E7%94%A8%E6%89%8B%E5%86%8C.md)
  - [谷歌输入法](https://github.com/openthos/app-testing-results/blob/master/APP_USER/%E8%B0%B7%E6%AD%8C%E8%BE%93%E5%85%A5%E6%B3%95_%E4%BD%BF%E7%94%A8%E6%89%8B%E5%86%8C.md)
  - [搜狗输入法](https://github.com/openthos/app-testing-results/blob/master/APP_USER/%E6%90%9C%E7%8B%97%E8%BE%93%E5%85%A5%E6%B3%95_%E4%BD%BF%E7%94%A8%E6%89%8B%E5%86%8C.md)
