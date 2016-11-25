@@ -13,7 +13,7 @@
 
 六.[任务栏](https://github.com/openthos/systemui-analysis/blob/master/Systemui_use_instructions/TaskBar%20%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E.md)
 
-七.通知栏
+七.[通知栏](https://github.com/openthos/systemui-analysis/blob/master/Systemui_use_instructions/NotificationBar%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E.md)
 
 
 八.系统设置
