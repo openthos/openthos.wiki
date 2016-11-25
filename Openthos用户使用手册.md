@@ -57,10 +57,10 @@
 十二.[关机（重启、锁定...）](https://github.com/openthos/systemui-analysis/blob/master/Systemui_use_instructions/Power_source.md)
 
 十三.技巧
- - 快捷键
- - 片选、复制、粘贴
- - 改变窗口尺寸
- - 命令行控制台
+ - [快捷键](https://github.com/openthos/multiwin-analysis/wiki)
+ - [片选、复制、粘贴](https://github.com/openthos/multiwin-analysis/wiki)
+ - [改变窗口尺寸](https://github.com/openthos/multiwin-analysis/wiki)
+ - [命令行控制台](https://github.com/openthos/multiwin-analysis/wiki)
 
 十四.高级
  - [[运行Android Studio|https://github.com/openthos/community-analysis/wiki/openthos%E4%B8%8B%E8%BF%90%E8%A1%8Candroid-stdio%E7%AD%89%E5%9B%BE%E5%BD%A2%E5%BA%94%E7%94%A8]]  
