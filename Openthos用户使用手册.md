@@ -40,20 +40,20 @@
  - 本地音乐
  - 网易云音乐  
  - 相机
- - Angry Birds
+ - 愤怒的小鸟
 
 十一.常用功能
 - 打印
 - 投影
 
-十二.OTA升级
+十二.系统自动升级（OTA）
 
 十三.其他
  - 跨应用复制，粘贴
- - 窗口resize
+ - 窗口
  - 快捷键使用
  - 几种关机方法
- - 系统控制台与UI之间的切换
+ - 系统控制台
  - [[OTO-FAQ|https://github.com/openthos/community-analysis/wiki/FAQ]]  
 
 十四.高级
