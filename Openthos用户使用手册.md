@@ -33,7 +33,7 @@
 
 * 工具
  - 应用商店
- - [豌豆夹]()
+ - [豌豆夹](https://github.com/openthos/app-testing-results/blob/master/APP_USER/%E8%B1%8C%E8%B1%86%E5%A4%B9_%E4%BD%BF%E7%94%A8%E6%89%8B%E5%86%8C.md)
  - [下载（下载管理）](https://github.com/openthos/community-analysis/blob/master/using-instractions/%E4%B8%8B%E8%BD%BD.md)
  - [终端模拟器](https://github.com/openthos/multiwin-analysis/blob/master/doc/lb/OtoTernminal%E4%BD%BF%E7%94%A8%E6%89%8B%E5%86%8C.md)
  - [计算器、时钟...](https://github.com/openthos/app-testing-results/blob/master/APP_USER/%E8%AE%A1%E7%AE%97%E5%99%A8%E3%80%81%E6%97%A5%E5%8E%86%E3%80%81%E6%97%B6%E9%92%9F_%E4%BD%BF%E7%94%A8%E6%96%B9%E5%BC%8F.md)
@@ -44,7 +44,7 @@
  - [本地音乐](https://github.com/openthos/app-testing-results/blob/master/APP_USER/%E9%9F%B3%E4%B9%90_%E4%BD%BF%E7%94%A8%E6%89%8B%E5%86%8C.md)
  - [网易云音乐](https://github.com/openthos/app-testing-results/blob/master/APP_USER/%E7%BD%91%E6%98%93%E4%BA%91%E9%9F%B3%E4%B9%90_%E4%BD%BF%E7%94%A8%E6%89%8B%E5%86%8C.md)  
  - [相机（照相摄像）](https://github.com/openthos/community-analysis/blob/master/using-instractions/%E7%9B%B8%E6%9C%BA.md)
- - [耳机、麦克风]()
+ - 耳机、麦克风
  - [愤怒的小鸟](https://github.com/openthos/app-testing-results/blob/master/APP_USER/%E6%84%A4%E6%80%92%E7%9A%84%E5%B0%8F%E9%B8%9F_%E4%BD%BF%E7%94%A8%E6%89%8B%E5%86%8C.md)
 
 十.常用功能
