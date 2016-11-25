@@ -54,7 +54,7 @@
 
 十一.系统升级
 
-十二.关机（重启、锁定...）
+十二.[关机（重启、锁定...）](https://github.com/openthos/systemui-analysis/blob/master/Systemui_use_instructions/Power_source.md)
 
 十三.技巧
  - 快捷键
