@@ -21,7 +21,7 @@
 九.常用软件
 * 办公
  - 文件管理器
- - [浏览器]()
+ - [浏览器](https://github.com/openthos/app-testing-results/blob/master/APP_USER/%E6%B5%8F%E8%A7%88%E5%99%A8_%E4%BD%BF%E7%94%A8%E6%89%8B%E5%86%8C.md)
  - [谷歌输入法]()
  - [搜狗输入法]()
  - [WPS 邮箱](https://github.com/openthos/community-analysis/blob/master/using-instractions/WPS%20%E9%82%AE%E7%AE%B1.md)
@@ -39,13 +39,13 @@
  - 计算器、时钟...
 
 * 娱乐
- - 泰捷视频
- - VLC播放器
- - 本地音乐
- - 网易云音乐  
- - 相机（照相摄像）
- - 耳机、麦克风
- - 愤怒的小鸟
+ - [泰捷视频](https://github.com/openthos/app-testing-results/blob/master/APP_USER/%E6%B3%B0%E6%8D%B7%E8%A7%86%E9%A2%91_%E4%BD%BF%E7%94%A8%E6%89%8B%E5%86%8C.md)
+ - [VLC播放器](https://github.com/openthos/app-testing-results/blob/master/APP_USER/VLC_%E4%BD%BF%E7%94%A8%E6%89%8B%E5%86%8C.md)
+ - [本地音乐](https://github.com/openthos/app-testing-results/blob/master/APP_USER/%E9%9F%B3%E4%B9%90_%E4%BD%BF%E7%94%A8%E6%89%8B%E5%86%8C.md)
+ - [网易云音乐](https://github.com/openthos/app-testing-results/blob/master/APP_USER/%E7%BD%91%E6%98%93%E4%BA%91%E9%9F%B3%E4%B9%90_%E4%BD%BF%E7%94%A8%E6%89%8B%E5%86%8C.md)  
+ - [相机（照相摄像）]()
+ - [耳机、麦克风]()
+ - [愤怒的小鸟](https://github.com/openthos/app-testing-results/blob/master/APP_USER/%E6%84%A4%E6%80%92%E7%9A%84%E5%B0%8F%E9%B8%9F_%E4%BD%BF%E7%94%A8%E6%89%8B%E5%86%8C.md)
 
 十.常用功能
 - [打印](https://github.com/openthos/systemui-analysis/blob/master/Systemui_use_instructions/Printer%E8%AF%B4%E6%98%8E%E4%B9%A6.md)
