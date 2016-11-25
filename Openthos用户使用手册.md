@@ -18,15 +18,17 @@
 
 八.系统设置
 
-九.自研APP
+九.系统APP
 - 文件管理器
 - 应用商店
+- Terminal
+- 下载
 
 十.常用软件
 * 办公
  - wps
- - Terminal
  - 浏览器
+ - 图库 
  - 微信
  - QQ
  - 文本编译器
@@ -34,9 +36,10 @@
  - 泰捷视频
  - Angry Birds
  - vlc
- - 网易云音乐
+ - 音乐
+  - 本地音乐
+  - 网易云音乐
  - 相机
- - 本地音乐
 
 十一.常用功能
 - 打印
@@ -49,6 +52,7 @@
  - 窗口resize
  - 快捷键使用
  - 几种关机方法
+ - ALT+F1/F7
  - [[OTO-FAQ|https://github.com/openthos/community-analysis/wiki/FAQ]]  
 
 十四.高级
