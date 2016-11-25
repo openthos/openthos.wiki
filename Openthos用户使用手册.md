@@ -21,7 +21,7 @@
 九.系统APP
 - 文件管理器
 - 应用商店
-- Terminal
+- 命令行终端窗口
 - 下载
 
 十.常用软件
@@ -53,7 +53,7 @@
  - 窗口resize
  - 快捷键使用
  - 几种关机方法
- - 控制台与UI之间的切换
+ - 系统控制台与UI之间的切换
  - [[OTO-FAQ|https://github.com/openthos/community-analysis/wiki/FAQ]]  
 
 十四.高级
