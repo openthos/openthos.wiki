@@ -3,9 +3,9 @@
 - [oto_img镜像安装](https://github.com/openthos/community-analysis/wiki/%E5%AE%89%E8%A3%85#install1)    
 - [iso 镜像安装](https://github.com/openthos/community-analysis/wiki/%E5%AE%89%E8%A3%85#install2)   
 
-二.开机启动界面
+二.开机界面
 
-三.第一次设置界面
+三.第一次启动设置界面
 
 
 四.桌面
