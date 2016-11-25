@@ -52,7 +52,7 @@
 - [投影](https://github.com/openthos/community-analysis/blob/master/using-instractions/%E6%8A%95%E5%BD%B1.md)
 - [截屏](https://github.com/openthos/systemui-analysis/blob/master/Systemui_use_instructions/NotificationBar%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E.md)
 
-十一.系统升级
+十一.[系统升级](https://github.com/zengxiaohua06/OTO/blob/patch-1/Ota%E5%8D%87%E7%BA%A7%E8%AF%B4%E6%98%8E%E4%B9%A6.md)
 
 十二.[关机（重启、锁定...）](https://github.com/openthos/systemui-analysis/blob/master/Systemui_use_instructions/Power_source.md)
 
