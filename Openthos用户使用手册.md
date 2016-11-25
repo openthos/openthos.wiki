@@ -9,7 +9,7 @@
 
 四.桌面
 
-五.开始菜单
+五.[开始菜单](https://github.com/openthos/systemui-analysis/blob/master/Systemui_use_instructions/StartupMenu_user_instructions.md)
 
 六.任务栏
 
