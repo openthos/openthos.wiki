@@ -35,7 +35,7 @@
  - 应用商店
  - 豌豆夹
  - 下载（下载管理）
- - 终端模拟器
+ - [终端模拟器](https://github.com/openthos/multiwin-analysis/blob/master/doc/lb/OtoTernminal%E4%BD%BF%E7%94%A8%E6%89%8B%E5%86%8C.md)
  - 计算器、时钟...
 
 * 娱乐
