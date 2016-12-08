@@ -105,6 +105,8 @@
  * [[Am命令用法|http://gityuan.com/2016/02/27/am-command/]]
  * [[ps进程命令|http://gityuan.com/2015/10/11/ps-command/]]
  * [[adb常用命令笔记|http://gityuan.com/2015/06/28/adb-notes/]]
+ * [[adb client, adb server, adbd原理浅析|http://blog.csdn.net/stpeace/article/details/24933813]]
+ * [[How ADB works|http://www.cnblogs.com/ifantastic/p/5186362.html]]
 
 ## latency on android
  * [[Android 开启 Latencytop|http://www.cnblogs.com/frustrated-wish/p/4883205.html]]
