@@ -11,6 +11,10 @@
 ## kernel panic相关
  + [[kernel panic分析|understand-kernel-panic]]
 
+## linux proc fs相关
+ + [Understanding /proc](https://fredrb.github.io/2016/10/01/Understanding-proc/)
+ + [linux /proc fs details](http://www.tldp.org/LDP/Linux-Filesystem-Hierarchy/html/proc.html)
+
 ## kernel performance相关
  + [60,000毫秒内对Linux的性能诊断](http://www.oschina.net/translate/linux-performance-analysis-in-60s)
  + [Tales from responsivenessland: why Linux feels slow, and how to fix that](https://rudd-o.com/linux-and-free-software/tales-from-responsivenessland-why-linux-feels-slow-and-how-to-fix-that)
