@@ -56,6 +56,7 @@
 * [[qemu/kvm相关|qemu-kvm-related]]
 * [[opengrok环境搭建]]
 * [[gpt相关简介]]
+* [[src browser in gedit|https://github.com/toobaz/gedit-source-code-browser/]]
 * [[docker-ubuntu-14.04-for-aosp-5x]]
 * [[tips on using wiki]]
 * [[ssh + tar 加速远程拷贝|http://blog.csdn.net/anke_pet/article/details/7067926]]
