@@ -38,7 +38,7 @@
  + [[开发者列表|developer list]]
 
 * 进度(Progress)
- + [[当前每周进展列表|oto-monthly-weely-progress]]
+ + [[当前每周进展列表|oto-monthly-weekly-progress]]
 
 * 修复缺陷(bugfix)
  + [最新bug列表](https://dev.openthos.org/zentao/zentao/bug-browse-1.html)
