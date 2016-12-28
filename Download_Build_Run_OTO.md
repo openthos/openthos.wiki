@@ -5,10 +5,11 @@
     cd OTO
     export PATH=$PATH:$PWD
 
+    目前工作的分支是multiwindow,请优先下载multiwindow分支.
     mkdir WORK_DIR
     cd WORK_DIR
     repo init -u https://github.com/openthos/OTO.git -b $branch
-    eg: repo init -u https://github.com/openthos/OTO.git -b multiwin-english
+    eg: repo init -u https://github.com/openthos/OTO.git -b multiwinow
     repo sync
 
 We have created different branches based on lollipop-x86 (required openjdk7),
