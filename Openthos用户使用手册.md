@@ -3,7 +3,7 @@
 - [带自动升级的安装](https://github.com/openthos/community-analysis/wiki/%E5%AE%89%E8%A3%85#install1)    
 - [传统安装](https://github.com/openthos/community-analysis/wiki/%E5%AE%89%E8%A3%85#install2)   
 
-二.开机
+二.开机(https://github.com/openthos/community-analysis/blob/master/pic/start.png)
 
 三.[首次配置](https://github.com/openthos/firtboot-config-analysis/blob/master/doc/summary/%E7%AC%AC%E4%B8%80%E6%AC%A1%E5%90%AF%E5%8A%A8%E7%95%8C%E9%9D%A2.md)
 
