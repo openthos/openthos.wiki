@@ -26,7 +26,7 @@
  - [搜狗输入法](https://github.com/openthos/app-testing-results/blob/master/APP_USER/%E6%90%9C%E7%8B%97%E8%BE%93%E5%85%A5%E6%B3%95_%E4%BD%BF%E7%94%A8%E6%89%8B%E5%86%8C.md)
  - [WPS 邮箱](https://github.com/openthos/community-analysis/blob/master/using-instractions/WPS%20%E9%82%AE%E7%AE%B1.md)
  - [WPS Office](https://github.com/openthos/community-analysis/blob/master/using-instractions/wps.md)
- - [微软 Office](https://github.com/openthos/community-analysis/tree/master/using-instractions)
+ - [微软 Office](https://github.com/openthos/community-analysis/blob/master/using-instractions/msoffice.md)
  - [图库](https://github.com/openthos/app-testing-results/blob/master/APP_USER/%E5%9B%BE%E5%BA%93_%E4%BD%BF%E7%94%A8%E6%89%8B%E5%86%8C.md)
  - [微信](https://github.com/openthos/community-analysis/blob/master/using-instractions/%E5%BE%AE%E4%BF%A1.md)
  - [QQ](https://github.com/openthos/community-analysis/blob/master/using-instractions/QQ.md)
