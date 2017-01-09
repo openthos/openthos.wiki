@@ -16,7 +16,7 @@ https://github.com/openthos/desktop-analysis/issues/237
 https://github.com/openthos/system-analysis/blob/master/weekreport/weeklyreport-2017-1-6.md
 
 ### Test组：
-
+https://github.com/openthos/app-testing-results/issues/417
 
 ## Weekly Report 2016-12-19~2016-12-23
 
