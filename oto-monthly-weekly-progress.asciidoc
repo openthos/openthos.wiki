@@ -1,3 +1,23 @@
+## Weekly Report 2017-1-3~2017-1-6
+
+### Multiwindow/Settings组：
+https://github.com/openthos/multiwin-analysis/issues/1024
+
+### Multiwindow/Analysis组：
+https://github.com/openthos/multiwin-analysis/issues/1026
+
+### Multiwindow/Systemui组：
+https://github.com/openthos/multiwin-analysis/issues/1025
+
+### Launcher组：
+https://github.com/openthos/desktop-analysis/issues/237
+
+### System-analysis组：
+
+
+### Test组：
+
+
 ## Weekly Report 2016-12-19~2016-12-23
 
 ### Multiwindow/Settings组：
