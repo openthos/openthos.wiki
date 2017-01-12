@@ -57,10 +57,10 @@
 十二.[关机（重启、锁定...）](https://github.com/openthos/systemui-analysis/blob/master/Systemui_use_instructions/Power_source.md)
 
 十三.技巧
- - [快捷键](https://github.com/openthos/multiwin-analysis/wiki)
- - [片选、复制、粘贴](https://github.com/openthos/multiwin-analysis/wiki)
- - [改变窗口尺寸](https://github.com/openthos/multiwin-analysis/wiki)
- - [命令行控制台](https://github.com/openthos/multiwin-analysis/wiki)
+ - [快捷键](https://github.com/openthos/multiwin-analysis/wiki/%E4%BD%BF%E7%94%A8%E6%8A%80%E5%B7%A7%E8%AF%B4%E6%98%8E%E4%B9%A6)
+ - [片选、复制、粘贴](https://github.com/openthos/multiwin-analysis/wiki/%E4%BD%BF%E7%94%A8%E6%8A%80%E5%B7%A7%E8%AF%B4%E6%98%8E%E4%B9%A6)
+ - [改变窗口尺寸](https://github.com/openthos/multiwin-analysis/wiki/%E4%BD%BF%E7%94%A8%E6%8A%80%E5%B7%A7%E8%AF%B4%E6%98%8E%E4%B9%A6)
+ - [命令行控制台](https://github.com/openthos/multiwin-analysis/wiki/%E4%BD%BF%E7%94%A8%E6%8A%80%E5%B7%A7%E8%AF%B4%E6%98%8E%E4%B9%A6)
 
 十四.高级
  - [[运行Android Studio|https://github.com/openthos/community-analysis/wiki/openthos%E4%B8%8B%E8%BF%90%E8%A1%8Candroid-studio%E7%AD%89%E5%9B%BE%E5%BD%A2%E5%BA%94%E7%94%A8]]  
