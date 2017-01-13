@@ -1,19 +1,19 @@
 ## Weekly Report 2017-1-9~2017-1-13
 
 ### Multiwindow/Settings组：
-
+https://github.com/openthos/community-analysis/blob/master/weekly%20report/libing_group_weekly_report.md
 
 ### Multiwindow/Analysis组：
 https://github.com/Chen-Gang/community-analysis
 
 ### Multiwindow/Systemui组：
-
+https://github.com/openthos/community-analysis/blob/master/weekly%20report/dongpeng_group_weekly_report.md
 
 ### Launcher组：
-
+https://github.com/openthos/community-analysis/blob/master/weekly%20report/Weekly%20Report%20about%20Launcher%20Group.md
 
 ### System-analysis组：
-
+https://github.com/openthos/community-analysis/blob/master/weekly%20report/Weekly%20Report%20about%20System.md
 
 ### Test组：
 https://github.com/openthos/community-analysis/blob/master/weekly%20report/Weekly%20Report%20about%20testing.md
