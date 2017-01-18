@@ -9,7 +9,7 @@
     mkdir WORK_DIR
     cd WORK_DIR
     repo init -u https://github.com/openthos/OTO.git -b $branch
-    eg: repo init -u https://github.com/openthos/OTO.git -b multiwinow
+    eg: repo init -u https://github.com/openthos/OTO.git -b multiwindow
     repo sync
 
 We have created different branches based on lollipop-x86 (required openjdk7),
