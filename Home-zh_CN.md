@@ -36,7 +36,7 @@
 
 * 开发者(Developers)
  + [[开发者列表|developer list]]
- + [实验室开发者工作准则]|(https://github.com/openthos/community-analysis/wiki/rules_of_daily_work)
+ + [实验室开发者工作准则](https://github.com/openthos/community-analysis/wiki/rules_of_daily_work)
 
 * 进度(Progress)
  + [[当前每周进展列表|oto-monthly-weekly-progress]]
