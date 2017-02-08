@@ -109,3 +109,7 @@ packages/apps没有仓库；
 - 第７步：发邮件通知
 
 ｀git send-email --To bigandroid@googlegroups.com 0001-frameworks-base-SystemUI-Use-little-fonts-for-notifi.patch｀ 
+
+## 基于docker的编译开发
+- [基于docker的ISO的编译](https://github.com/openthos/oto_lkp/blob/master/doc/compiler/docker.md)
+- [docker ubuntu 14.04 for aosp 5x](https://github.com/openthos/openthos/wiki/docker-ubuntu-14.04-for-aosp-5x)
