@@ -1,4 +1,48 @@
-#  developer list (2016.08 Plan)
+# developer list (2017.02-current)
+- android-x86：黄志伟
+- printer:　何兴鹏，陶琛嵘，曹永韧
+- multiwin: 陈刚，李兵，王之旭，卢宁
+- firefox/browser：陈刚，董鹏，刘晓旭
+- EFIbootloader/BOTO: 陈威，王建兴
+- multidisplay: 王建兴
+- setting: 李兵，周怡洁，曾非非
+- input method: 李兵
+- Systemui:　董鹏，刘晓旭，曹永韧
+- OTA: 曾非非，陈威，王建兴
+- APP Store：罗俊欢，曾非非
+- firstboot-config: 李兵，周怡洁
+- Desktop/Launcher: 王之旭，陈鹏，卢宁，罗俊欢，曹海洋
+- testing: 刘明明，周恩强，张琳苹，李玲芝，匡东洋, 叶雷，张婕
+- kernel: 陈渝，王建兴
+- develop-maintain: 陈渝，王建兴
+- linux-with-android：陈刚，何兴鹏，陶琛嵘
+- SQA: 杨兰娟，刘馨
+- Office Manager：刘馨
+- opensource community: 叶雷，张婕
+
+# developer list (2016.10-2017.02)
+- printer:　何兴鹏，陶琛嵘，曹永韧
+- multiwin: 陈刚，李兵，王之旭，卢宁
+- firefox/browser：陈刚，董鹏，刘晓旭
+- EFIbootloader/BOTO: 陈威，王建兴
+- multidisplay: 王建兴
+- setting: 李兵，周怡洁，曾非非
+- input method: 李兵
+- Systemui:　董鹏，刘晓旭，曹永韧
+- OTA: 曾非非，陈威，王建兴
+- APP Store：罗俊欢，曾非非
+- firstboot-config: 李兵，周怡洁
+- Desktop/Launcher: 王之旭，陈鹏，卢宁，罗俊欢，曹海洋
+- testing: 刘明明，周恩强，张琳苹，叶雷，张婕
+- kernel: 陈渝，王建兴
+- develop-maintain: 陈渝，王建兴
+- linux-with-android：陈刚，何兴鹏，陶琛嵘
+- SQA: 杨兰娟，刘馨
+- Office Manager：刘馨
+- open-source community: 叶雷，张婕
+
+
+#  developer list (2016.08-2016.10)
 ##　Current Sub-Projs and Developers (20160801-20160831)
 - printer:　Yongren Cao
 - multiwin: Gang Chen
