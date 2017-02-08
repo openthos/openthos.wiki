@@ -15,7 +15,6 @@
  - [硬件支持列表](https://github.com/openthos/app-testing-results/blob/master/%E6%B5%8B%E8%AF%95%E8%AE%BE%E5%A4%87%E5%88%97%E8%A1%A8.md)
  - [系统扩展列表](https://github.com/openthos/app-testing-results/blob/master/system-test-list.md)
  - [应用支持列表](https://github.com/openthos/app-testing-results/blob/master/%E5%BA%94%E7%94%A8%E6%B5%8B%E8%AF%95%E5%88%97%E8%A1%A8.md)
-
  - [[2017年1月计划|oto-monthly-plan-201701]]
 
 **开始(Get start)**
