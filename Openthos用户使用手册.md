@@ -1,7 +1,5 @@
 ## 目录  
-一. 安装  
-- [带自动升级的安装](https://github.com/openthos/community-analysis/wiki/%E5%AE%89%E8%A3%85#install1)    
-- [传统安装](https://github.com/openthos/community-analysis/wiki/%E5%AE%89%E8%A3%85#install2)   
+一. [安装]   (https://github.com/openthos/community-analysis/wiki/%E5%AE%89%E8%A3%85#install1)  
 
 二.[开机](https://github.com/openthos/community-analysis/blob/master/using-instractions/%E5%BC%80%E6%9C%BA%E7%95%8C%E9%9D%A2.md)
 
