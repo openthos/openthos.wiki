@@ -12,7 +12,7 @@
 - APP Store：罗俊欢，曾非非
 - firstboot-config: 李兵，周怡洁
 - Desktop/Launcher: 王之旭，陈鹏，卢宁，罗俊欢，曹海洋
-- testing: 刘明明，周恩强，张琳苹，李玲芝，匡东洋, 叶雷，张婕
+- testing: 刘明明，周生强，张琳苹，李玲芝，江沁, 叶雷，张婕
 - autotesting：向勇，毛英明，敖权，刘明明，张琳苹，薛海龙，雷蕾
 - kernel: 陈渝，王建兴
 - develop-maintain: 陈渝，王建兴
