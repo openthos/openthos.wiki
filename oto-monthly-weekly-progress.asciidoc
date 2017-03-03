@@ -1,10 +1,30 @@
+## Monthkly Report 2017-2
+
+### Multiwindow/Settings组：
+
+
+### Multiwindow/Analysis组：
+https://github.com/openthos/multiwin-analysis/issues/1246
+
+### Multiwindow/Systemui组：
+
+
+### Launcher组：
+
+
+### System-analysis组：
+
+
+### Test组：
+
+
 ## Weekly Report 2017-1-9~2017-1-13
 
 ### Multiwindow/Settings组：
 https://github.com/openthos/community-analysis/blob/master/weekly%20report/libing_group_weekly_report.md
 
 ### Multiwindow/Analysis组：
-https://github.com/Chen-Gang/community-analysis
+https://github.com/openthos/community-analysis/blob/master/weekly%20report/chengang_group_weekly_report.md
 
 ### Multiwindow/Systemui组：
 https://github.com/openthos/community-analysis/blob/master/weekly%20report/dongpeng_group_weekly_report.md
