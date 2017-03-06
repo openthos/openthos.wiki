@@ -7,16 +7,16 @@
 https://github.com/openthos/multiwin-analysis/issues/1246
 
 ### Multiwindow/Systemui组：
-
+https://github.com/openthos/community-analysis/blob/master/weekly%20report/Mounth%20Report%20about%20SystemUI%20Group.md
 
 ### Launcher组：
-
+https://github.com/openthos/community-analysis/blob/master/weekly%20report/Mounth%20Report%20about%20Launcher%20Group.md
 
 ### System-analysis组：
 
 
 ### Test组：
-
+https://github.com/openthos/community-analysis/blob/master/weekly%20report/Mounth%20Report%20about%20Testing%20Group.md
 
 ## Weekly Report 2017-1-9~2017-1-13
 
