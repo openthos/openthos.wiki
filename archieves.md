@@ -31,5 +31,5 @@ PassWord: y48g
  + [[Android开发指导|develop-android]] 
  + [[文档撰写指导|develop-writing]]
  + [[github使用指导|using-github]]
- + [test](http://m.blog.csdn.net/article/details?id=51173850)  
+ + [GitBook](http://m.blog.csdn.net/article/details?id=51173850)  
 **[[Troubleshooting]]**
