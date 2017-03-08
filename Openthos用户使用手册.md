@@ -65,6 +65,6 @@
  - [[系统源码下载|https://github.com/openthos/OTO]]
 
 十五.[[问答（FAQ）|https://github.com/openthos/community-analysis/wiki/FAQ]]  
-十六.[备注] (www.baidu.com)
+十六.[备注] (https://github.com/openthos/community-analysis/blob/master/%E5%A4%87%E6%B3%A8.md)
 
 
