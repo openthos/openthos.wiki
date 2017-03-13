@@ -21,12 +21,13 @@ https://github.com/openthos/community-analysis/blob/master/weekly%20report/Mount
 ## Weekly Report 2017-1-9~2017-1-13
 
 ### Multiwindow/Settings组：
-https://github.com/openthos/community-analysis/blob/master/weekly%20report/libing_group_weekly_report.md
+https://github.com/openthos/community-analysis/blob/master/weekly%20report/Weekly%20Report%20about%20Settings.md
 
 ### Multiwindow/Analysis组：
 https://github.com/openthos/community-analysis/blob/master/weekly%20report/chengang_group_weekly_report.md
 
 ### Multiwindow/Systemui组：
+https://github.com/openthos/community-analysis/blob/master/weekly%20report/Weekly_report_about_SystemUI.md
 https://github.com/openthos/community-analysis/blob/master/weekly%20report/dongpeng_group_weekly_report.md
 
 ### Launcher组：
