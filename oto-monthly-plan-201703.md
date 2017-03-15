@@ -1,7 +1,7 @@
 # 提高openthos的可用性
 
 - 分析[OPENTHOS用户使用手册](http://dev.openthos.org/userguide/)中未解决的bug/feature，并根据优先级进行解决
-
+- 发布OPENTHOS-1.0-RC1
               
 ##输入法的bugs 
 
