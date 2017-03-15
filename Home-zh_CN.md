@@ -7,7 +7,7 @@
 我们将从小事一步一步做起，也许就能完成一个有趣的事情--可在桌面上玩的android！
 现在就可以下载一个安装镜像试试！
 
-- **2017.03.15 发布了OPENTHOS-1.0-RC1**
+- **2017.03.15 OPENTHOS-1.0-RC1发布了**
 
 [下载OTO ISO地址](http://pan.baidu.com/s/1kVauJ5t) -- PassWord: y48g
 
