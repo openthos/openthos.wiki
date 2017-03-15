@@ -5,6 +5,8 @@
     cd OTO
     export PATH=$PATH:$PWD
 
+    03/15/2017 OPENTHOS RC1 RELEASE
+    repo init -u https://github.com/openthos/OTO.git -b openthos-rc1
     目前工作的分支是multiwindow,请优先下载multiwindow分支.
     mkdir WORK_DIR
     cd WORK_DIR
