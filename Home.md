@@ -3,9 +3,10 @@ OTO(OPENTHOS) wiki list
 [[Chinese Wiki Page|Home-zh_CN]].
 
 ###Overview
+
 **OPENTHOS == our home-brew desktop OS wihch can run android apps+linux apps in multi-windows mode**
 
-2017.03.15 OPENTHOS-1.0-RC1 was released.
+- ** 2017.03.15 OPENTHOS-1.0-RC1 was released. **
 
 ### Getting start
 
