@@ -21,7 +21,7 @@
 **开始(Get start)**
 
 * 社区帮助文档（关于安装，使用等方面的帮助信息）
- + [[Openthos用户使用手册|https://github.com/openthos/openthos/wiki/Openthos%E7%94%A8%E6%88%B7%E4%BD%BF%E7%94%A8%E6%89%8B%E5%86%8C]]
+ + [[OPENTHOS用户使用手册|http://dev.openthos.org/userguide/]]
  + [[OTO安装|https://github.com/openthos/community-analysis/wiki/%E5%AE%89%E8%A3%85]]
  + [[chroot&编译OTO|https://github.com/openthos/community-analysis/wiki/chroot%E5%88%B0ubuntu]]
  + [[OTO-FAQ|https://github.com/openthos/community-analysis/wiki/FAQ]]
