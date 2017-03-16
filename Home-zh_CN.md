@@ -48,3 +48,7 @@
   + [每日重点问题整理](https://github.com/openthos/app-testing-results/blob/master/%E6%AF%8F%E6%97%A5%E9%87%8D%E7%82%B9%E9%97%AE%E9%A2%98%E6%95%B4%E7%90%86.md)
 
 **[[各种Linux/Android/Android-x86/OTO开发相关信息和学习资料|archieves]]**
+
+## 其他信息
+- 用户使用问题反馈 https://github.com/openthos/userguide-analysis/issues
+- 用户电子邮件反馈 openthos2017@126.com
