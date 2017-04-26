@@ -8,6 +8,7 @@
 现在就可以下载一个安装镜像试试！
 
 - **2017.03.15 OPENTHOS-1.0-RC1发布了**
+- 近期重要目标：在2017年6月完成同方装机计划
 
 [下载OTO ISO地址](http://pan.baidu.com/s/1kVauJ5t) -- PassWord: y48g
 
@@ -16,7 +17,6 @@
  - [硬件支持列表](https://github.com/openthos/app-testing-results/blob/master/%E6%B5%8B%E8%AF%95%E8%AE%BE%E5%A4%87%E5%88%97%E8%A1%A8.md)
  - [系统扩展列表](https://github.com/openthos/app-testing-results/blob/master/system-test-list.md)
  - [应用支持列表](https://github.com/openthos/app-testing-results/blob/master/%E5%BA%94%E7%94%A8%E6%B5%8B%E8%AF%95%E5%88%97%E8%A1%A8.md)
- - [[2017年3月计划|oto-monthly-plan-201703]]
 
 **开始(Get start)**
 
@@ -40,7 +40,8 @@
   + [实验室开发者工作准则](https://github.com/openthos/community-analysis/wiki/rules_of_daily_work)
 
 - 进度(Progress)
-  + [[当前每周进展列表|oto-monthly-weekly-progress]]
+  + [[当前个项目组每周进展列表|oto-monthly-weekly-progress]]
+  + [当前项目总体进展（基于同方装机目标）](https://github.com/openthos/community-analysis/tree/master/weekly%20report/work-progress)
 
 - 修复缺陷(bugfix)
   + [最新bug列表](https://dev.openthos.org/zentao/zentao/bug-browse-1.html)
