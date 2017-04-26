@@ -43,8 +43,7 @@
   + [[当前个项目组每周进展列表|oto-monthly-weekly-progress]]
   + [当前项目总体进展（基于同方装机目标）](https://github.com/openthos/community-analysis/tree/master/weekly%20report/work-progress)
 
-**[[各种Linux/Android/Android-x86/OTO开发相关信息和学习资料|archieves]]**
-
 ## 其他信息
+- **[[各种Linux/Android/Android-x86/OTO开发相关信息和学习资料|archieves]]**
 - 用户使用问题反馈 https://github.com/openthos/userguide-analysis/issues
 - 用户电子邮件反馈 openthos2017@126.com
