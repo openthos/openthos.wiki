@@ -24,8 +24,11 @@
  + [[20160415前的进展列表|progress-before-20160415]]
  + [[20160115前的进展列表|progress-before-20160115]]
  + [[开发者总结报告--20160115里程碑|summary-before-20160115]]
+
 * 修复缺陷(bugfix)
- + [最新bug列表](https://dev.openthos.org/zentao/zentao/bug-browse-1.html)
+  + [最新bug列表](https://dev.openthos.org/zentao/zentao/bug-browse-1.html)
+  + [2017-03-15前需解决的BUG列表](https://github.com/openthos/community-analysis/blob/master/stage/2017-03-15%E5%89%8D%E9%9C%80%E8%A7%A3%E5%86%B3%E7%9A%84BUG%E5%88%97%E8%A1%A8.md)
+  + [2017-03-15前每日重点问题整理](https://github.com/openthos/app-testing-results/blob/master/%E6%AF%8F%E6%97%A5%E9%87%8D%E7%82%B9%E9%97%AE%E9%A2%98%E6%95%B4%E7%90%86.md)
  + [[20160429前的bug列表|buglist--20160429]]
 * 讨论交流(discuss)
  + [[20160422-openthos界面设计讨论|20160422-openthos-ui-discuss]]
