@@ -34,5 +34,6 @@ PassWord: y48g
  + [GitBook](http://m.blog.csdn.net/article/details?id=51173850)
 ### 其他
  + [Android-x86-7.1代码开发说明](Android-x86-7.1-dev)
+ + [openthos虚拟机测试配置](openthos-for-VM-testing)
 
 **[[Troubleshooting]]**
