@@ -32,5 +32,7 @@ PassWord: y48g
  + [[文档撰写指导|develop-writing]]
  + [[github使用指导|using-github]]
  + [GitBook](http://m.blog.csdn.net/article/details?id=51173850)
+### 其他
+ + [Android-x86-7.1代码开发说明](../Android-x86-7.1-dev)
 
 **[[Troubleshooting]]**
