@@ -1,4 +1,30 @@
-# developer list (2017.02-current)
+# 目前在清华实验室工作的工程师列表
+## developer list (2017.0708-Current)
+- 需求分析/用户体验：刘锋，薛海龙
+- android-x86：黄志伟，王建兴，肖络元
+- printer:　曹永韧
+- multiwin: 刘晓旭，罗浩
+- firefox/browser：刘晓旭
+- EFIbootloader/BOTO: 陈威，王建兴
+- multidisplay: 王建兴，肖络元
+- setting: 刘晓旭
+- input method: 曹永韧，刘晓旭
+- Systemui:　曹永韧，罗俊欢
+- OTA: 刘晓旭，陈威，王建兴，王之旭
+- APP Store：罗俊欢
+- firstboot-config: 刘晓旭
+- Desktop/Launcher: 王之旭，陈鹏，卢宁
+- testing: 张琳苹，江沁, 周怡洁
+- autotesting：向勇，毛英明，敖权，张琳苹，薛海龙，雷蕾
+- kernel: 黄志伟，肖络元，陈渝，王建兴
+- develop-maintain: 肖络元
+- linux-on-android：罗浩，陈渝
+- UI：吴琼，邬冠上，李玲芝
+- SQA: 刘馨
+- Office Manager：刘馨
+- opensource community: 刘馨，张琳苹
+
+## developer list (2017.02-2017.07.07)
 - android-x86：黄志伟
 - printer:　何兴鹏，陶琛嵘，曹永韧
 - multiwin: 陈刚，李兵，王之旭，卢宁
@@ -22,7 +48,7 @@
 - Office Manager：刘馨
 - opensource community: 叶雷，张婕
 
-# developer list (2016.10-2017.02)
+## developer list (2016.10-2017.02)
 - printer:　何兴鹏，陶琛嵘，曹永韧
 - multiwin: 陈刚，李兵，王之旭，卢宁
 - firefox/browser：陈刚，董鹏，刘晓旭
@@ -46,8 +72,8 @@
 - open-source community: 叶雷，张婕
 
 
-#  developer list (2016.08-2016.10)
-##　Current Sub-Projs and Developers (20160801-20160831)
+##  developer list (2016.08-2016.10)
+###　Current Sub-Projs and Developers (20160801-20160831)
 - printer:　Yongren Cao
 - multiwin: Gang Chen
 - EFIbootloader/BOTO: Wei Chen
@@ -63,7 +89,7 @@
 - develop-maintain: Yu Chen
 - SQA: Lanjuan Yang
 
-#  developer list (2016.07 Plan)
+##  developer list (2016.07 Plan)
 
 | Name  | Github Id  |  July Plan|
 | ----- | --------- | --------- |
@@ -92,7 +118,7 @@
 | [[肖络元]]   |  elliott10   |  [[个人计划|https://github.com/openthos/kernelci-analysis/issues/37]]   |
 | [[王琪]]   |  mengyu234   |  [[个人计划|https://github.com/openthos/multiwin-analysis/issues/261]]   |
 
-# developer list（before 201601）
+## developer list（before 201601）
 
 | name  | github id  |  git repo | work descript |
 | ----- | --------- | --------- | ------------- |
