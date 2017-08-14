@@ -32,8 +32,8 @@ Where $branch is any branch name described in the list below.
     make iso_img -j$ProcessorNum     //if you build first time, plase build it again
 OR
 
-    make efi_img -j$ProcessorNum     //for UEFI
-    make efi_img -j$ProcessorNum     //if you build first time, plase build it again
+    make oto_img -j$ProcessorNum     //for UEFI
+    make oto_img -j$ProcessorNum     //if you build first time, plase build it again
     
     out directory: out/target/product/
 
