@@ -25,6 +25,7 @@
 
   + [[OPENTHOS用户使用手册|http://dev.openthos.org/userguide/]]
   + [[OTO安装|https://github.com/openthos/community-analysis/wiki/%E5%AE%89%E8%A3%85]]
+  + [[在虚拟机中安装OPENTHOS|https://github.com/openthos/userguide-analysis/blob/master/anzhuang/%E5%9C%A8%E8%99%9A%E6%8B%9F%E6%9C%BA%E6%88%96%E6%A8%A1%E6%8B%9F%E5%99%A8%E4%B8%AD%E5%AE%89%E8%A3%85OPENTHOS.md]]
   + [[chroot&编译OTO|https://github.com/openthos/community-analysis/wiki/chroot%E5%88%B0ubuntu]]
   + [[OTO-FAQ|https://github.com/openthos/community-analysis/wiki/FAQ]]
 
