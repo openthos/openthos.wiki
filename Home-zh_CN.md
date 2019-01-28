@@ -14,10 +14,8 @@
 
 * [[小目标|openthos-smallgoal]]
 
- - [硬件支持列表](https://github.com/openthos/app-testing-results/blob/master/%E6%B5%8B%E8%AF%95%E8%AE%BE%E5%A4%87%E5%88%97%E8%A1%A8.md)
- - [系统扩展列表](https://github.com/openthos/app-testing-results/blob/master/system-test-list.md)
- - [应用列表（通过基本测试）](https://github.com/openthos/app-testing-results/blob/master/%E5%BA%94%E7%94%A8%E6%B5%8B%E8%AF%95%E5%88%97%E8%A1%A8.md)
- - [应用列表（通过详细测试）](https://github.com/openthos/app-testing-results/blob/master/%E5%BA%94%E7%94%A8%E6%B5%8B%E8%AF%95%E5%88%97%E8%A1%A8%E7%B2%BE%E9%80%89.md)
+ - [硬件支持列表](https://github.com/openthos/app-testing-results/blob/master/list/%E6%B5%8B%E8%AF%95%E8%AE%BE%E5%A4%87%E5%88%97%E8%A1%A8.md)
+ - [支持应用列表](https://github.com/openthos/app-testing-results/blob/master/list/%E5%BA%94%E7%94%A8%E6%B5%8B%E8%AF%95%E5%88%97%E8%A1%A8%E7%B2%BE%E9%80%89.md)
 
 **开始(Get start)**
 
