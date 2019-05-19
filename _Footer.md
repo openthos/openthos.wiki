@@ -1,4 +1,4 @@
-* The softs developed by OPENTHOS are based on GPL. The docs written by OPENTHOS are based on CC-BY-SA.
+* The preferred license for OPENTHOS softs is the Apache Software License, Version 2.0 ("Apache 2.0") and license of docs is CC-BY-SA.
 * [AOSP](https://source.android.com/)是我们的基石
 * 黄志伟先生等发起和长期开发的[android-x86](http://android-x86.org/), Tieto等是我们的基础和榜样
 * 参与/合作单位/个人：同方，一铭，android-x86, 北大，清华，北京工业大学，西安邮电大学，南开大学
