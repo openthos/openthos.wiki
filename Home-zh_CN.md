@@ -8,7 +8,10 @@
 现在就可以下载一个安装镜像试试！
 
 - **2017.07.30 OPENTHOS-1.0-20170730发布了**
-- 近期重要目标：在2017年8月完成同方装机计划
+- 在2017年8月完成同方装机计划
+- 2018年，基于android-x86 5.0发布了openthos 2.0 预览版
+- 2019年5月，基于android-x86 5.x发布了openthos 2.1
+- 2019年6月，开始基于android-x86 8.x，开发openthos 8.x（与android版本好一致） 
 
 [下载OTO ISO地址](http://pan.baidu.com/s/1kVauJ5t) -- PassWord: y48g
 
